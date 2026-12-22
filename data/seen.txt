@@ -16,6 +16,7 @@ accenture|ant-on-the-boundary
 accenture|article-views-i
 accenture|assign-cookies
 accenture|average-time-of-process-per-machine
+accenture|baseball-game
 accenture|best-time-to-buy-and-sell-stock
 accenture|best-time-to-buy-and-sell-stock-ii
 accenture|binary-tree-right-side-view
@@ -59,11 +60,13 @@ accenture|integer-break
 accenture|integer-to-roman
 accenture|intersection-of-two-arrays
 accenture|isomorphic-strings
+accenture|jump-game-ii
 accenture|koko-eating-bananas
 accenture|kth-largest-element-in-an-array
 accenture|largest-number
 accenture|largest-odd-number-in-string
 accenture|largest-rectangle-in-histogram
+accenture|length-of-last-word
 accenture|letter-combinations-of-a-phone-number
 accenture|linked-list-cycle
 accenture|longest-common-prefix
@@ -72,6 +75,7 @@ accenture|longest-increasing-subsequence
 accenture|longest-palindrome
 accenture|longest-palindromic-subsequence
 accenture|longest-palindromic-substring
+accenture|longest-repeating-character-replacement
 accenture|longest-substring-without-repeating-characters
 accenture|longest-valid-parentheses
 accenture|lru-cache
@@ -192,6 +196,7 @@ adobe|add-two-numbers
 adobe|amount-of-time-for-binary-tree-to-be-infected
 adobe|basic-calculator
 adobe|basic-calculator-ii
+adobe|basic-calculator-iii
 adobe|best-time-to-buy-and-sell-stock
 adobe|binary-search-tree-iterator
 adobe|binary-tree-level-order-traversal
@@ -247,6 +252,7 @@ adobe|kth-largest-element-in-an-array
 adobe|largest-combination-with-bitwise-and-greater-than-zero
 adobe|largest-number
 adobe|largest-rectangle-in-histogram
+adobe|lfu-cache
 adobe|longest-common-prefix
 adobe|longest-consecutive-sequence
 adobe|longest-increasing-path-in-a-matrix
@@ -334,6 +340,7 @@ adobe|string-to-integer-atoi
 adobe|subarray-sum-equals-k
 adobe|sum-of-all-subset-xor-totals
 adobe|surrounded-regions
+adobe|task-scheduler
 adobe|tenth-line
 adobe|threshold-majority-queries
 adobe|to-be-or-not-to-be
@@ -507,6 +514,7 @@ akamai|palindromic-substrings
 akamai|spiral-matrix
 akamai|two-sum
 akamai|unique-paths
+akamai|valid-parentheses
 akuna-capital|can-make-palindrome-from-substring
 akuna-capital|cherry-pickup
 akuna-capital|constrained-subsequence-sum
@@ -525,6 +533,7 @@ akuna-capital|number-of-different-subsequences-gcds
 akuna-capital|number-of-operations-to-make-network-connected
 akuna-capital|reduce-array-size-to-the-half
 akuna-capital|shortest-and-lexicographically-smallest-beautiful-string
+akuna-capital|sort-array-by-increasing-frequency
 alibaba|kth-largest-element-in-an-array
 alibaba|path-sum-iv
 alibaba|split-array-with-equal-sum
@@ -533,6 +542,7 @@ alibaba|valid-parenthesis-string
 allincall|number-of-rectangles-that-can-form-the-largest-square
 alphonso|maximum-number-of-removable-characters
 alten|longest-common-prefix
+altimetrik|daily-temperatures
 altimetrik|maximum-number-of-pairs-in-array
 altimetrik|swap-nodes-in-pairs
 altimetrik|two-sum
@@ -621,6 +631,7 @@ amazon|basic-calculator-iii
 amazon|battleships-in-a-board
 amazon|beautiful-arrangement
 amazon|beautiful-array
+amazon|beautiful-towers-i
 amazon|best-meeting-point
 amazon|best-poker-hand
 amazon|best-sightseeing-pair
@@ -720,6 +731,7 @@ amazon|check-if-two-string-arrays-are-equivalent
 amazon|check-knight-tour-configuration
 amazon|cherry-pickup
 amazon|cherry-pickup-ii
+amazon|choose-k-elements-with-maximum-sum
 amazon|cinema-seat-allocation
 amazon|circular-array-loop
 amazon|classes-with-at-least-5-students
@@ -728,6 +740,7 @@ amazon|climbing-stairs
 amazon|clone-binary-tree-with-random-pointer
 amazon|clone-graph
 amazon|clone-n-ary-tree
+amazon|closest-binary-search-tree-value
 amazon|closest-binary-search-tree-value-ii
 amazon|closest-divisors
 amazon|closest-equal-element-queries
@@ -759,6 +772,7 @@ amazon|confirmation-rate
 amazon|connecting-cities-with-minimum-cost
 amazon|consecutive-characters
 amazon|consecutive-numbers
+amazon|consecutive-numbers-sum
 amazon|construct-binary-search-tree-from-preorder-traversal
 amazon|construct-binary-tree-from-inorder-and-postorder-traversal
 amazon|construct-binary-tree-from-preorder-and-inorder-traversal
@@ -787,6 +801,7 @@ amazon|convert-a-number-to-hexadecimal
 amazon|convert-binary-number-in-a-linked-list-to-integer
 amazon|convert-binary-search-tree-to-sorted-doubly-linked-list
 amazon|convert-bst-to-greater-tree
+amazon|convert-date-to-binary
 amazon|convert-integer-to-the-sum-of-two-no-zero-integers
 amazon|convert-sorted-array-to-binary-search-tree
 amazon|convert-sorted-list-to-binary-search-tree
@@ -807,10 +822,12 @@ amazon|count-commas-in-range-ii
 amazon|count-complete-subarrays-in-an-array
 amazon|count-complete-tree-nodes
 amazon|count-covered-buildings
+amazon|count-days-spent-together
 amazon|count-days-without-meetings
 amazon|count-different-palindromic-subsequences
 amazon|count-elements-with-maximum-frequency
 amazon|count-elements-with-strictly-smaller-and-greater-elements
+amazon|count-fertile-pyramids-in-a-land
 amazon|count-good-meals
 amazon|count-good-nodes-in-binary-tree
 amazon|count-good-numbers
@@ -822,6 +839,7 @@ amazon|count-largest-group
 amazon|count-negative-numbers-in-a-sorted-matrix
 amazon|count-nodes-equal-to-average-of-subtree
 amazon|count-nodes-with-the-highest-score
+amazon|count-non-decreasing-subarrays-after-k-operations
 amazon|count-number-of-bad-pairs
 amazon|count-number-of-distinct-integers-after-reverse-operations
 amazon|count-number-of-maximum-bitwise-or-subsets
@@ -884,6 +902,7 @@ amazon|count-unguarded-cells-in-the-grid
 amazon|count-unique-characters-of-all-substrings-of-a-given-string
 amazon|count-univalue-subtrees
 amazon|count-unreachable-pairs-of-nodes-in-an-undirected-graph
+amazon|count-valid-suffix-sorts-i
 amazon|count-vowel-strings-in-ranges
 amazon|count-vowel-substrings-of-a-string
 amazon|count-ways-to-build-good-strings
@@ -901,6 +920,7 @@ amazon|cousins-in-binary-tree
 amazon|cousins-in-binary-tree-ii
 amazon|create-a-dataframe-from-list
 amazon|create-binary-tree-from-descriptions
+amazon|create-grid-with-exactly-one-path
 amazon|create-hello-world-function
 amazon|create-maximum-number
 amazon|create-target-array-in-the-given-order
@@ -918,6 +938,7 @@ amazon|cyclically-rotating-a-grid
 amazon|daily-leads-and-partners
 amazon|daily-temperatures
 amazon|data-stream-as-disjoint-intervals
+amazon|day-of-the-week
 amazon|day-of-the-year
 amazon|decode-string
 amazon|decode-the-message
@@ -1114,6 +1135,7 @@ amazon|find-largest-value-in-each-tree-row
 amazon|find-leaves-of-binary-tree
 amazon|find-longest-self-contained-substring
 amazon|find-longest-special-substring-that-occurs-thrice-i
+amazon|find-loyal-customers
 amazon|find-lucky-integer-in-an-array
 amazon|find-maximum-non-decreasing-array-length
 amazon|find-maximum-value-in-a-constrained-sequence
@@ -1163,6 +1185,7 @@ amazon|find-the-duplicate-number
 amazon|find-the-highest-altitude
 amazon|find-the-index-of-the-first-occurrence-in-a-string
 amazon|find-the-index-of-the-large-integer
+amazon|find-the-k-beauty-of-a-number
 amazon|find-the-k-or-of-an-array
 amazon|find-the-k-sum-of-an-array
 amazon|find-the-k-th-character-in-string-game-i
@@ -1274,6 +1297,7 @@ amazon|group-sold-products-by-the-date
 amazon|group-the-people-given-the-group-size-they-belong-to
 amazon|grumpy-bookstore-owner
 amazon|guess-number-higher-or-lower
+amazon|guess-number-higher-or-lower-ii
 amazon|guess-the-word
 amazon|h-index
 amazon|hamming-distance
@@ -1502,6 +1526,7 @@ amazon|manhattan-distances-of-all-arrangements-of-pieces
 amazon|map-of-highest-peak
 amazon|market-analysis-i
 amazon|market-analysis-ii
+amazon|match-substring-after-replacement
 amazon|matchsticks-to-square
 amazon|matrix-block-sum
 amazon|matrix-diagonal-sum
@@ -1526,6 +1551,7 @@ amazon|maximal-square
 amazon|maximize-active-section-with-trade-i
 amazon|maximize-active-section-with-trade-ii
 amazon|maximize-area-of-square-hole-in-grid
+amazon|maximize-consecutive-elements-in-an-array-after-modification
 amazon|maximize-cyclic-partition-score
 amazon|maximize-distance-to-closest-person
 amazon|maximize-fixed-points-after-deletions
@@ -1616,6 +1642,7 @@ amazon|maximum-number-of-events-that-can-be-attended
 amazon|maximum-number-of-events-that-can-be-attended-ii
 amazon|maximum-number-of-fish-in-a-grid
 amazon|maximum-number-of-groups-with-increasing-length
+amazon|maximum-number-of-items-from-sale-i
 amazon|maximum-number-of-jumps-to-reach-the-last-index
 amazon|maximum-number-of-k-divisible-components
 amazon|maximum-number-of-non-overlapping-substrings
@@ -1758,8 +1785,11 @@ amazon|minimum-cost-to-convert-string-i
 amazon|minimum-cost-to-convert-string-ii
 amazon|minimum-cost-to-convert-string-iii
 amazon|minimum-cost-to-cut-a-stick
+amazon|minimum-cost-to-divide-array-into-subarrays
 amazon|minimum-cost-to-equalize-array
+amazon|minimum-cost-to-equalize-arrays-using-swaps
 amazon|minimum-cost-to-hire-k-workers
+amazon|minimum-cost-to-make-all-array-elements-equal
 amazon|minimum-cost-to-make-all-characters-equal
 amazon|minimum-cost-to-make-array-equal
 amazon|minimum-cost-to-make-arrays-identical
@@ -1789,6 +1819,7 @@ amazon|minimum-domino-rotations-for-equal-row
 amazon|minimum-edge-reversals-so-every-node-is-reachable
 amazon|minimum-equal-sum-of-two-arrays-after-replacing-zeros
 amazon|minimum-falling-path-sum
+amazon|minimum-flips-to-make-a-or-b-equal-to-c
 amazon|minimum-flips-to-make-binary-string-coherent
 amazon|minimum-fuel-cost-to-report-to-the-capital
 amazon|minimum-garden-perimeter-to-collect-enough-apples
@@ -1819,11 +1850,13 @@ amazon|minimum-non-zero-product-of-the-array-elements
 amazon|minimum-number-game
 amazon|minimum-number-of-arrows-to-burst-balloons
 amazon|minimum-number-of-chairs-in-a-waiting-room
+amazon|minimum-number-of-changes-to-make-binary-string-beautiful
 amazon|minimum-number-of-coins-to-be-added
 amazon|minimum-number-of-days-to-disconnect-island
 amazon|minimum-number-of-days-to-eat-n-oranges
 amazon|minimum-number-of-days-to-make-m-bouquets
 amazon|minimum-number-of-flips-to-make-the-binary-string-alternating
+amazon|minimum-number-of-food-buckets-to-feed-the-hamsters
 amazon|minimum-number-of-groups-to-create-a-valid-assignment
 amazon|minimum-number-of-increments-on-subarrays-to-form-a-target-array
 amazon|minimum-number-of-k-consecutive-bit-flips
@@ -1877,6 +1910,7 @@ amazon|minimum-pair-removal-to-sort-array-i
 amazon|minimum-pair-removal-to-sort-array-ii
 amazon|minimum-path-sum
 amazon|minimum-penalty-for-a-shop
+amazon|minimum-positive-sum-subarray
 amazon|minimum-recolors-to-get-k-consecutive-black-blocks
 amazon|minimum-removals-to-balance-array
 amazon|minimum-remove-to-make-valid-parentheses
@@ -1920,6 +1954,7 @@ amazon|minimum-unique-word-abbreviation
 amazon|minimum-value-to-get-positive-step-by-step-sum
 amazon|minimum-weighted-subgraph-with-the-required-paths
 amazon|minimum-window-substring
+amazon|minimum-xor-path-in-a-grid
 amazon|mirror-reflection
 amazon|missing-element-in-sorted-array
 amazon|missing-number
@@ -1990,6 +2025,7 @@ amazon|number-of-distinct-islands-ii
 amazon|number-of-employees-who-met-the-target
 amazon|number-of-enclaves
 amazon|number-of-equivalent-domino-pairs
+amazon|number-of-flowers-in-full-bloom
 amazon|number-of-good-pairs
 amazon|number-of-good-paths
 amazon|number-of-good-ways-to-split-a-string
@@ -2051,6 +2087,7 @@ amazon|operations-on-tree
 amazon|optimal-account-balancing
 amazon|optimal-division
 amazon|optimal-partition-of-string
+amazon|optimize-water-distribution-in-a-village
 amazon|orderly-queue
 amazon|out-of-boundary-paths
 amazon|pacific-atlantic-water-flow
@@ -2064,6 +2101,7 @@ amazon|palindrome-number
 amazon|palindrome-pairs
 amazon|palindrome-partitioning
 amazon|palindrome-partitioning-ii
+amazon|palindromic-path-queries-in-a-tree
 amazon|palindromic-substrings
 amazon|pancake-sorting
 amazon|parallel-courses
@@ -2082,6 +2120,7 @@ amazon|partition-to-k-equal-sum-subsets
 amazon|partitioning-into-minimum-number-of-deci-binary-numbers
 amazon|pascals-triangle
 amazon|pascals-triangle-ii
+amazon|pass-the-pillow
 amazon|patching-array
 amazon|path-crossing
 amazon|path-existence-queries-in-a-graph-i
@@ -2126,6 +2165,7 @@ amazon|prime-palindrome
 amazon|prime-subtraction-operation
 amazon|print-binary-tree
 amazon|prison-cells-after-n-days
+amazon|process-restricted-friend-requests
 amazon|process-string-with-special-operations-i
 amazon|process-string-with-special-operations-ii
 amazon|process-tasks-using-servers
@@ -2184,6 +2224,7 @@ amazon|reconstruct-itinerary
 amazon|recover-a-tree-from-preorder-traversal
 amazon|recover-binary-search-tree
 amazon|rectangle-area
+amazon|rectangle-area-ii
 amazon|rectangle-overlap
 amazon|recyclable-and-low-fat-products
 amazon|redundant-connection
@@ -2303,8 +2344,10 @@ amazon|search-in-rotated-sorted-array-ii
 amazon|search-insert-position
 amazon|search-suggestions-system
 amazon|second-highest-salary
+amazon|second-largest-digit-in-a-string
 amazon|second-minimum-node-in-a-binary-tree
 amazon|second-minimum-time-to-reach-destination
+amazon|select-data
 amazon|select-k-disjoint-special-substrings
 amazon|self-dividing-numbers
 amazon|sell-diminishing-valued-colored-balls
@@ -2323,6 +2366,7 @@ amazon|set-intersection-size-at-least-two
 amazon|set-matrix-zeroes
 amazon|set-mismatch
 amazon|shift-2d-grid
+amazon|shifting-letters
 amazon|shifting-letters-ii
 amazon|shopping-offers
 amazon|shortest-and-lexicographically-smallest-beautiful-string
@@ -2340,12 +2384,14 @@ amazon|shortest-path-in-binary-matrix
 amazon|shortest-path-to-get-all-keys
 amazon|shortest-path-visiting-all-nodes
 amazon|shortest-path-with-alternating-colors
+amazon|shortest-path-with-at-most-k-consecutive-identical-characters
 amazon|shortest-subarray-to-be-removed-to-make-array-sorted
 amazon|shortest-subarray-with-or-at-least-k-i
 amazon|shortest-subarray-with-sum-at-least-k
 amazon|shortest-unsorted-continuous-subarray
 amazon|shortest-word-distance
 amazon|shuffle-an-array
+amazon|shuffle-string
 amazon|shuffle-the-array
 amazon|sign-of-the-product-of-an-array
 amazon|similar-string-groups
@@ -2361,6 +2407,7 @@ amazon|sliding-puzzle
 amazon|sliding-subarray-beauty
 amazon|sliding-window-maximum
 amazon|sliding-window-median
+amazon|smallest-common-region
 amazon|smallest-divisible-digit-product-i
 amazon|smallest-divisible-digit-product-ii
 amazon|smallest-even-multiple
@@ -2375,6 +2422,7 @@ amazon|smallest-number-with-all-set-bits
 amazon|smallest-palindromic-rearrangement-i
 amazon|smallest-range-covering-elements-from-k-lists
 amazon|smallest-range-ii
+amazon|smallest-stable-index-i
 amazon|smallest-string-starting-from-leaf
 amazon|smallest-string-with-swaps
 amazon|smallest-subarrays-with-maximum-bitwise-or
@@ -2431,11 +2479,13 @@ amazon|sqrtx
 amazon|squares-of-a-sorted-array
 amazon|stable-subarrays-with-equal-boundary-and-interior-sum
 amazon|step-by-step-directions-from-a-binary-tree-node-to-another
+amazon|steps-to-make-array-non-decreasing
 amazon|stock-price-fluctuation
 amazon|stone-game
 amazon|stone-game-ii
 amazon|stone-game-iii
 amazon|stone-game-ix
+amazon|stone-removal-game
 amazon|strange-printer
 amazon|stream-of-characters
 amazon|strictly-palindromic-number
@@ -2456,6 +2506,7 @@ amazon|subarray-with-elements-greater-than-varying-threshold
 amazon|subarrays-distinct-element-sum-of-squares-i
 amazon|subarrays-distinct-element-sum-of-squares-ii
 amazon|subarrays-with-k-different-integers
+amazon|subsequence-after-one-replacement
 amazon|subsets
 amazon|subsets-ii
 amazon|substring-matching-pattern
@@ -2514,8 +2565,10 @@ amazon|target-sum
 amazon|task-scheduler
 amazon|task-scheduler-ii
 amazon|teemo-attacking
+amazon|tenth-line
 amazon|text-justification
 amazon|the-earliest-and-latest-rounds-where-players-compete
+amazon|the-earliest-moment-when-everyone-become-friends
 amazon|the-k-th-lexicographical-string-of-all-happy-strings-of-length-n
 amazon|the-k-weakest-rows-in-a-matrix
 amazon|the-kth-factor-of-n
@@ -2605,6 +2658,7 @@ amazon|valid-parentheses
 amazon|valid-parenthesis-string
 amazon|valid-perfect-square
 amazon|valid-phone-numbers
+amazon|valid-square
 amazon|valid-sudoku
 amazon|valid-tic-tac-toe-state
 amazon|valid-triangle-number
@@ -2626,6 +2680,7 @@ amazon|water-bottles
 amazon|water-bottles-ii
 amazon|ways-to-express-an-integer-as-sum-of-powers
 amazon|web-crawler
+amazon|web-crawler-multithreaded
 amazon|widest-possible-fence
 amazon|widest-vertical-area-between-two-points-containing-no-points
 amazon|wiggle-sort
@@ -2661,6 +2716,7 @@ amdocs|design-a-3d-binary-matrix-with-efficient-layer-tracking
 amdocs|number-of-divisible-substrings
 amdocs|single-number
 amd|3sum
+amd|binary-gap
 amd|climbing-stairs
 amd|integer-to-roman
 amd|longest-substring-without-repeating-characters
@@ -2760,6 +2816,7 @@ anduril|ransom-note
 anduril|reverse-bits
 anduril|rotate-image
 anduril|rotting-oranges
+anduril|search-a-2d-matrix-ii
 anduril|search-in-rotated-sorted-array
 anduril|search-suggestions-system
 anduril|shortest-path-in-binary-matrix
@@ -2899,6 +2956,7 @@ apple|first-letter-to-appear-twice
 apple|first-missing-positive
 apple|first-unique-character-in-a-string
 apple|fizz-buzz
+apple|flatten-binary-tree-to-linked-list
 apple|flatten-nested-list-iterator
 apple|flood-fill
 apple|gas-station
@@ -3007,6 +3065,7 @@ apple|pacific-atlantic-water-flow
 apple|palindromic-substrings
 apple|parse-lisp-expression
 apple|partition-equal-subset-sum
+apple|partition-to-k-equal-sum-subsets
 apple|pascals-triangle
 apple|path-sum
 apple|paths-in-matrix-whose-sum-is-divisible-by-k
@@ -3014,6 +3073,7 @@ apple|peeking-iterator
 apple|permutation-in-string
 apple|permutations
 apple|permutations-ii
+apple|powx-n
 apple|product-of-array-except-self
 apple|product-of-the-last-k-numbers
 apple|random-pick-with-weight
@@ -3115,6 +3175,7 @@ apple|web-crawler-multithreaded
 apple|word-break
 apple|word-ladder
 apple|word-ladder-ii
+apple|word-pattern
 apple|word-pattern-ii
 apple|word-search
 apple|word-search-ii
@@ -3218,6 +3279,7 @@ atlassian|best-time-to-buy-and-sell-stock
 atlassian|best-time-to-buy-and-sell-stock-ii
 atlassian|boats-to-save-people
 atlassian|can-place-flowers
+atlassian|continuous-subarray-sum
 atlassian|count-palindromic-subsequences
 atlassian|count-vowel-strings-in-ranges
 atlassian|design-a-food-rating-system
@@ -3230,6 +3292,7 @@ atlassian|find-first-and-last-position-of-element-in-sorted-array
 atlassian|find-k-closest-elements
 atlassian|find-the-width-of-columns-of-a-grid
 atlassian|group-anagrams
+atlassian|guess-the-word
 atlassian|high-access-employees
 atlassian|jump-game-ii
 atlassian|koko-eating-bananas
@@ -3255,6 +3318,7 @@ atlassian|maximum-xor-product
 atlassian|meeting-rooms-ii
 atlassian|meeting-rooms-iii
 atlassian|merge-intervals
+atlassian|min-stack
 atlassian|minimum-cost-to-convert-string-i
 atlassian|minimum-cost-to-convert-string-ii
 atlassian|minimum-difficulty-of-a-job-schedule
@@ -3268,6 +3332,7 @@ atlassian|rank-teams-by-votes
 atlassian|rearranging-fruits
 atlassian|russian-doll-envelopes
 atlassian|serialize-and-deserialize-binary-tree
+atlassian|shortest-distance-from-all-buildings
 atlassian|smallest-missing-non-negative-integer-after-operations
 atlassian|stock-price-fluctuation
 atlassian|tallest-billboard
@@ -3440,6 +3505,7 @@ blackrock|find-the-maximum-sum-of-node-values
 blackrock|group-anagrams
 blackrock|happy-number
 blackrock|integer-to-roman
+blackrock|letter-combinations-of-a-phone-number
 blackrock|longest-palindromic-substring
 blackrock|lowest-common-ancestor-of-a-binary-search-tree
 blackrock|lowest-common-ancestor-of-a-binary-tree
@@ -3447,6 +3513,7 @@ blackrock|maximum-profit-from-trading-stocks
 blackrock|maximum-subtree-of-the-same-color
 blackrock|missing-number
 blackrock|number-of-islands
+blackrock|pairs-of-songs-with-total-durations-divisible-by-60
 blackrock|transform-binary-string-using-subsequence-sort
 blackrock|two-sum
 blackrock|valid-parentheses
@@ -3457,6 +3524,7 @@ blend|number-of-matching-subsequences
 blend|spiral-matrix
 blinkit|amount-of-time-for-binary-tree-to-be-infected
 blinkit|group-anagrams
+blinkit|lru-cache
 blinkit|maximum-subarray
 blinkit|single-element-in-a-sorted-array
 blinkit|sliding-window-maximum
@@ -3556,6 +3624,7 @@ bloomberg|bulls-and-cows
 bloomberg|burst-balloons
 bloomberg|bus-routes
 bloomberg|calculate-amount-paid-in-taxes
+bloomberg|calculate-money-in-leetcode-bank
 bloomberg|calculator-with-method-chaining
 bloomberg|can-make-arithmetic-progression-from-sequence
 bloomberg|can-place-flowers
@@ -3637,6 +3706,7 @@ bloomberg|count-beautiful-splits-in-an-array
 bloomberg|count-binary-substrings
 bloomberg|count-commas-in-range
 bloomberg|count-complete-tree-nodes
+bloomberg|count-days-spent-together
 bloomberg|count-days-without-meetings
 bloomberg|count-elements-with-maximum-frequency
 bloomberg|count-equal-and-divisible-pairs-in-an-array
@@ -3670,6 +3740,7 @@ bloomberg|count-subarrays-where-max-element-appears-at-least-k-times
 bloomberg|count-subarrays-with-majority-element-i
 bloomberg|count-submatrices-with-all-ones
 bloomberg|count-symmetric-integers
+bloomberg|count-the-digits-that-divide-a-number
 bloomberg|count-the-hidden-sequences
 bloomberg|count-the-number-of-arrays-with-k-matching-adjacent-elements
 bloomberg|count-the-number-of-consistent-strings
@@ -3751,6 +3822,7 @@ bloomberg|diagonal-traverse
 bloomberg|diameter-of-binary-tree
 bloomberg|difference-between-element-sum-and-digit-sum-of-an-array
 bloomberg|different-ways-to-add-parentheses
+bloomberg|distant-barcodes
 bloomberg|distinct-subsequences
 bloomberg|distinct-subsequences-ii
 bloomberg|distribute-candies
@@ -3793,6 +3865,7 @@ bloomberg|expression-add-operators
 bloomberg|factorial-trailing-zeroes
 bloomberg|fair-candy-swap
 bloomberg|fancy-sequence
+bloomberg|faulty-keyboard
 bloomberg|fibonacci-number
 bloomberg|filling-bookcase-shelves
 bloomberg|filter-elements-from-array
@@ -3803,6 +3876,7 @@ bloomberg|find-a-peak-element-ii
 bloomberg|find-a-safe-walk-through-a-grid
 bloomberg|find-all-anagrams-in-a-string
 bloomberg|find-all-duplicates-in-an-array
+bloomberg|find-all-groups-of-farmland
 bloomberg|find-all-k-distant-indices-in-an-array
 bloomberg|find-all-numbers-disappeared-in-an-array
 bloomberg|find-all-possible-recipes-from-given-supplies
@@ -3917,6 +3991,7 @@ bloomberg|fraction-to-recurring-decimal
 bloomberg|frequency-of-the-most-frequent-element
 bloomberg|friend-requests-ii-who-has-the-most-friends
 bloomberg|frog-jump
+bloomberg|frog-jump-ii
 bloomberg|frog-position-after-t-seconds
 bloomberg|fruit-into-baskets
 bloomberg|fruits-into-baskets-ii
@@ -4043,6 +4118,7 @@ bloomberg|linked-list-cycle
 bloomberg|linked-list-cycle-ii
 bloomberg|linked-list-in-binary-tree
 bloomberg|long-pressed-name
+bloomberg|longest-arithmetic-sequence-after-changing-at-most-one-element
 bloomberg|longest-arithmetic-subsequence
 bloomberg|longest-balanced-subarray-i
 bloomberg|longest-balanced-substring-i
@@ -4059,8 +4135,10 @@ bloomberg|longest-happy-string
 bloomberg|longest-harmonious-subsequence
 bloomberg|longest-increasing-path-in-a-matrix
 bloomberg|longest-increasing-subsequence
+bloomberg|longest-mountain-in-array
 bloomberg|longest-nice-subarray
 bloomberg|longest-nice-substring
+bloomberg|longest-non-decreasing-subarray-after-replacing-at-most-one-element
 bloomberg|longest-palindrome
 bloomberg|longest-palindrome-by-concatenating-two-letter-words
 bloomberg|longest-palindromic-subsequence
@@ -4070,6 +4148,7 @@ bloomberg|longest-strictly-increasing-or-strictly-decreasing-subarray
 bloomberg|longest-string-chain
 bloomberg|longest-subarray-of-1s-after-deleting-one-element
 bloomberg|longest-subarray-with-maximum-bitwise-and
+bloomberg|longest-subarray-with-restricted-pair-sums
 bloomberg|longest-subsequence-with-non-zero-bitwise-xor
 bloomberg|longest-substring-of-one-repeating-character
 bloomberg|longest-substring-with-at-least-k-repeating-characters
@@ -4094,6 +4173,7 @@ bloomberg|making-a-large-island
 bloomberg|managers-with-at-least-5-direct-reports
 bloomberg|map-of-highest-peak
 bloomberg|market-analysis-i
+bloomberg|match-substring-after-replacement
 bloomberg|matchsticks-to-square
 bloomberg|matrix-diagonal-sum
 bloomberg|max-area-of-island
@@ -4182,6 +4262,7 @@ bloomberg|maximum-score-words-formed-by-letters
 bloomberg|maximum-square-area-by-removing-fences-from-a-field
 bloomberg|maximum-subarray
 bloomberg|maximum-subarray-sum-with-length-divisible-by-k
+bloomberg|maximum-subarray-with-equal-products
 bloomberg|maximum-subsequence-score
 bloomberg|maximum-sum-bst-in-binary-tree
 bloomberg|maximum-sum-circular-subarray
@@ -4214,10 +4295,12 @@ bloomberg|merge-two-binary-trees
 bloomberg|merge-two-sorted-lists
 bloomberg|middle-of-the-linked-list
 bloomberg|min-cost-climbing-stairs
+bloomberg|min-cost-to-connect-all-points
 bloomberg|min-stack
 bloomberg|mini-parser
 bloomberg|minimize-deviation-in-array
 bloomberg|minimize-hamming-distance-after-swap-operations
+bloomberg|minimize-maximum-pair-sum-in-array
 bloomberg|minimize-string-length
 bloomberg|minimize-xor
 bloomberg|minimized-maximum-of-products-distributed-to-any-store
@@ -4282,6 +4365,7 @@ bloomberg|minimum-operations-to-make-all-array-elements-equal
 bloomberg|minimum-operations-to-make-array-elements-zero
 bloomberg|minimum-operations-to-make-array-values-equal-to-k
 bloomberg|minimum-operations-to-make-binary-array-elements-equal-to-one-i
+bloomberg|minimum-operations-to-make-elements-within-k-subarrays-equal
 bloomberg|minimum-operations-to-make-the-array-alternating
 bloomberg|minimum-operations-to-make-the-integer-zero
 bloomberg|minimum-operations-to-reduce-an-integer-to-0
@@ -4303,6 +4387,7 @@ bloomberg|minimum-time-visiting-all-points
 bloomberg|minimum-total-distance-traveled
 bloomberg|minimum-value-to-get-positive-step-by-step-sum
 bloomberg|minimum-window-substring
+bloomberg|minimum-xor-path-in-a-grid
 bloomberg|mirror-distance-of-an-integer
 bloomberg|missing-number
 bloomberg|monotonic-array
@@ -4342,6 +4427,7 @@ bloomberg|nth-digit
 bloomberg|nth-highest-salary
 bloomberg|number-of-1-bits
 bloomberg|number-of-boomerangs
+bloomberg|number-of-closed-islands
 bloomberg|number-of-digit-one
 bloomberg|number-of-distinct-islands
 bloomberg|number-of-distinct-substrings-in-a-string
@@ -4511,6 +4597,7 @@ bloomberg|reschedule-meetings-for-maximum-free-time-ii
 bloomberg|reshape-data-melt
 bloomberg|restaurant-growth
 bloomberg|restore-ip-addresses
+bloomberg|restore-the-array-from-adjacent-pairs
 bloomberg|return-length-of-arguments-passed
 bloomberg|reveal-cards-in-increasing-order
 bloomberg|reverse-bits
@@ -4586,6 +4673,7 @@ bloomberg|shortest-string-that-contains-three-strings
 bloomberg|shortest-subarray-to-be-removed-to-make-array-sorted
 bloomberg|shortest-subarray-with-sum-at-least-k
 bloomberg|shortest-unsorted-continuous-subarray
+bloomberg|shuffle-an-array
 bloomberg|shuffle-the-array
 bloomberg|simple-bank-system
 bloomberg|simplify-path
@@ -4754,6 +4842,7 @@ bloomberg|unique-paths-iii
 bloomberg|user-activity-for-the-past-30-days-i
 bloomberg|using-a-robot-to-print-the-lexicographically-smallest-string
 bloomberg|valid-anagram
+bloomberg|valid-arrangement-of-pairs
 bloomberg|valid-mountain-array
 bloomberg|valid-number
 bloomberg|valid-palindrome
@@ -4808,6 +4897,7 @@ bny-mellon|lexicographically-maximum-mex-array
 bny-mellon|lfu-cache
 bny-mellon|longest-substring-without-repeating-characters
 bny-mellon|maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts
+bny-mellon|maximum-number-of-upgradable-servers
 bny-mellon|merge-intervals
 bny-mellon|merge-sorted-array
 bny-mellon|minimize-length-of-array-using-operations
@@ -4822,24 +4912,31 @@ bolt|check-if-all-characters-have-equal-number-of-occurrences
 bolt|get-watched-videos-by-your-friends
 bolt|minimum-string-length-after-removing-substrings
 bolt|subarray-sum-equals-k
+booking-com|coin-change
 booking-com|coloring-a-border
 booking-com|course-schedule
 booking-com|delete-duplicate-folders-in-system
 booking-com|group-anagrams
 booking-com|integer-to-roman
 booking-com|k-highest-ranked-items-within-a-price-range
+booking-com|longest-substring-without-repeating-characters
 booking-com|longest-valid-parentheses
 booking-com|lru-cache
 booking-com|maximal-square
+booking-com|move-zeroes
 booking-com|order-two-columns-independently
 booking-com|permutations
 booking-com|reconstruct-itinerary
+booking-com|reverse-linked-list-ii
 booking-com|reward-top-k-students
 booking-com|roman-to-integer
 booking-com|sliding-window-maximum
 booking-com|two-out-of-three
+booking-com|two-sum
 booking-com|valid-parentheses
+booking-com|word-break
 bosch|palindrome-number
+bosch|reverse-integer
 box|number-of-1-bits
 box|redundant-connection
 box|rotate-array
@@ -4848,6 +4945,7 @@ box|univalued-binary-tree
 box|word-ladder
 box|word-ladder-ii
 bp|diagonal-traverse-ii
+bp|group-anagrams
 braze|candy-crush
 bridgewater-associates|count-strictly-increasing-subarrays
 bridgewater-associates|knight-dialer
@@ -4874,6 +4972,7 @@ bytedance|climbing-stairs
 bytedance|clone-graph
 bytedance|combination-sum
 bytedance|combination-sum-ii
+bytedance|container-with-most-water
 bytedance|course-schedule
 bytedance|decode-string
 bytedance|delete-node-in-a-bst
@@ -4912,6 +5011,7 @@ bytedance|remove-k-digits
 bytedance|remove-zero-sum-consecutive-nodes-from-linked-list
 bytedance|restore-ip-addresses
 bytedance|reverse-linked-list-ii
+bytedance|rotate-array
 bytedance|rotate-image
 bytedance|rotting-oranges
 bytedance|search-in-rotated-sorted-array
@@ -4965,6 +5065,7 @@ capgemini|coin-change
 capgemini|container-with-most-water
 capgemini|contains-duplicate
 capgemini|count-elements-with-maximum-frequency
+capgemini|decode-string
 capgemini|exchange-seats
 capgemini|fibonacci-number
 capgemini|find-first-and-last-position-of-element-in-sorted-array
@@ -4977,6 +5078,7 @@ capgemini|longest-happy-string
 capgemini|longest-substring-without-repeating-characters
 capgemini|lowest-common-ancestor-of-a-binary-search-tree
 capgemini|median-of-two-sorted-arrays
+capgemini|merge-sorted-array
 capgemini|merge-two-sorted-lists
 capgemini|minimize-maximum-pair-sum-in-array
 capgemini|move-zeroes
@@ -4993,11 +5095,13 @@ capgemini|roman-to-integer
 capgemini|rotate-array
 capgemini|second-highest-salary
 capgemini|sort-colors
+capgemini|squares-of-a-sorted-array
 capgemini|subarray-sum-equals-k
 capgemini|trapping-rain-water
 capgemini|two-sum
 capgemini|valid-anagram
 capgemini|valid-palindrome
+capgemini|valid-parentheses
 capital-one|add-strings
 capital-one|add-two-numbers
 capital-one|alternating-digit-sum
@@ -5011,6 +5115,7 @@ capital-one|calculate-digit-sum-of-a-string
 capital-one|candy-crush
 capital-one|coin-change
 capital-one|container-with-most-water
+capital-one|count-almost-equal-pairs-ii
 capital-one|count-alternating-subarrays
 capital-one|count-nice-pairs-in-an-array
 capital-one|count-operations-to-obtain-zero
@@ -5061,10 +5166,12 @@ capital-one|reconstruct-itinerary
 capital-one|remove-boxes
 capital-one|restore-the-array-from-adjacent-pairs
 capital-one|reverse-nodes-in-k-group
+capital-one|robot-return-to-origin
 capital-one|roman-to-integer
 capital-one|rotate-array
 capital-one|rotate-image
 capital-one|rotating-the-box
+capital-one|rotting-oranges
 capital-one|simple-bank-system
 capital-one|simplify-path
 capital-one|sort-colors
@@ -5121,6 +5228,7 @@ chime|daily-temperatures
 chime|design-browser-history
 chime|detonate-the-maximum-bombs
 chime|letter-combinations-of-a-phone-number
+chime|word-break-ii
 chubb|count-subarrays-with-fixed-bounds
 chubb|gas-station
 chubb|sum-of-subarray-ranges
@@ -5149,6 +5257,7 @@ cisco|convert-binary-number-in-a-linked-list-to-integer
 cisco|count-of-integers
 cisco|course-schedule
 cisco|decode-string
+cisco|design-authentication-manager
 cisco|design-browser-history
 cisco|design-search-autocomplete-system
 cisco|diagonal-traverse
@@ -5172,6 +5281,8 @@ cisco|kth-smallest-element-in-a-bst
 cisco|largest-rectangle-in-histogram
 cisco|letter-combinations-of-a-phone-number
 cisco|linked-list-cycle
+cisco|linked-list-cycle-ii
+cisco|logger-rate-limiter
 cisco|longest-common-subsequence
 cisco|longest-consecutive-sequence
 cisco|longest-palindromic-subsequence
@@ -5186,9 +5297,11 @@ cisco|maximum-length-of-pair-chain
 cisco|maximum-product-of-two-elements-in-an-array
 cisco|maximum-subarray
 cisco|meeting-rooms-ii
+cisco|merge-in-between-linked-lists
 cisco|merge-intervals
 cisco|merge-k-sorted-lists
 cisco|merge-sorted-array
+cisco|middle-of-the-linked-list
 cisco|min-stack
 cisco|minimum-cost-to-make-array-equal
 cisco|minimum-sensors-to-cover-grid
@@ -5384,6 +5497,7 @@ citigroup|minimum-size-subarray-sum
 citigroup|number-of-visible-people-in-a-queue
 citigroup|rotate-image
 citigroup|two-sum
+citigroup|valid-parentheses
 citi|best-time-to-buy-and-sell-stock
 citi|evaluate-reverse-polish-notation
 citi|longest-substring-without-repeating-characters
@@ -5475,6 +5589,7 @@ cognizant|median-of-two-sorted-arrays
 cognizant|merge-sorted-array
 cognizant|merge-two-sorted-lists
 cognizant|minimum-absolute-difference
+cognizant|minimum-operations-to-make-binary-array-elements-equal-to-one-i
 cognizant|move-zeroes
 cognizant|next-permutation
 cognizant|nth-highest-salary
@@ -5507,10 +5622,12 @@ cognizant|valid-parentheses
 cohesity|find-median-from-data-stream
 cohesity|lru-cache
 cohesity|merge-k-sorted-lists
+cohesity|minimum-window-substring
 cohesity|number-of-flowers-in-full-bloom
 cohesity|path-with-minimum-effort
 cohesity|search-in-rotated-sorted-array
 cohesity|sliding-window-maximum
+cohesity|word-search
 coinbase|best-time-to-buy-and-sell-stock
 coinbase|check-if-there-is-a-valid-partition-for-the-array
 coinbase|course-schedule-ii
@@ -5624,6 +5741,7 @@ coupang|lru-cache
 coupang|maximum-good-subarray-sum
 coupang|maximum-number-of-alloys
 coupang|maximum-number-of-tasks-you-can-assign
+coupang|maximum-points-you-can-obtain-from-cards
 coupang|maximum-subarray
 coupang|merge-intervals
 coupang|merge-k-sorted-lists
@@ -5641,6 +5759,7 @@ coupang|remove-k-digits
 coupang|reorganize-string
 coupang|search-a-2d-matrix
 coupang|search-a-2d-matrix-ii
+coupang|search-in-rotated-sorted-array
 coupang|shopping-offers
 coupang|shortest-bridge
 coupang|single-element-in-a-sorted-array
@@ -5783,6 +5902,7 @@ de-shaw|coin-change
 de-shaw|coin-change-ii
 de-shaw|consecutive-numbers-sum
 de-shaw|container-with-most-water
+de-shaw|contiguous-array
 de-shaw|count-binary-substrings
 de-shaw|count-the-number-of-incremovable-subarrays-ii
 de-shaw|count-valid-sequences
@@ -5792,6 +5912,7 @@ de-shaw|decode-ways
 de-shaw|design-a-leaderboard
 de-shaw|determine-the-winner-of-a-bowling-game
 de-shaw|diameter-of-binary-tree
+de-shaw|distinct-subsequences
 de-shaw|equal-row-and-column-pairs
 de-shaw|excel-sheet-column-title
 de-shaw|find-first-and-last-position-of-element-in-sorted-array
@@ -5827,6 +5948,7 @@ de-shaw|longest-string-chain
 de-shaw|longest-substring-without-repeating-characters
 de-shaw|longest-valid-parentheses
 de-shaw|loud-and-rich
+de-shaw|lowest-common-ancestor-of-a-binary-search-tree
 de-shaw|lru-cache
 de-shaw|majority-element
 de-shaw|max-consecutive-ones-iii
@@ -5855,6 +5977,7 @@ de-shaw|minimum-cost-to-make-at-least-one-valid-path-in-a-grid
 de-shaw|minimum-cost-to-merge-stones
 de-shaw|minimum-cost-walk-in-weighted-graph
 de-shaw|minimum-deletions-to-make-string-k-special
+de-shaw|minimum-moves-to-equal-array-elements-ii
 de-shaw|minimum-number-of-pushes-to-type-word-ii
 de-shaw|minimum-number-of-refueling-stops
 de-shaw|minimum-number-of-taps-to-open-to-water-a-garden
@@ -5916,12 +6039,14 @@ dell|break-a-palindrome
 dell|count-binary-substrings
 dell|delete-duplicate-emails
 dell|department-top-three-salaries
+dell|first-unique-character-in-a-string
 dell|generate-parentheses
 dell|group-anagrams
 dell|longest-substring-without-repeating-characters
 dell|maximum-subarray
 dell|merge-two-sorted-lists
 dell|minimum-value-to-get-positive-step-by-step-sum
+dell|subsets
 dell|trapping-rain-water
 dell|two-sum
 dell|valid-anagram
@@ -5931,12 +6056,15 @@ deloitte|add-binary
 deloitte|asteroid-collision
 deloitte|best-time-to-buy-and-sell-stock
 deloitte|change-null-values-in-a-table-to-the-previous-value
+deloitte|check-if-word-is-valid-after-substitutions
 deloitte|climbing-stairs
 deloitte|coin-change
 deloitte|container-with-most-water
 deloitte|customers-who-never-order
 deloitte|edit-distance
+deloitte|find-the-index-of-the-first-occurrence-in-a-string
 deloitte|first-unique-character-in-a-string
+deloitte|generate-parentheses
 deloitte|group-anagrams
 deloitte|kth-largest-element-in-an-array
 deloitte|longest-common-prefix
@@ -5965,6 +6093,7 @@ deloitte|second-highest-salary
 deloitte|shortest-unsorted-continuous-subarray
 deloitte|split-array-largest-sum
 deloitte|subarray-sum-equals-k
+deloitte|subarrays-with-k-different-integers
 deloitte|super-ugly-number
 deloitte|two-sum
 deloitte|valid-anagram
@@ -5995,6 +6124,7 @@ deutsche-bank|split-array-with-same-average
 deutsche-bank|squares-of-a-sorted-array
 deutsche-bank|the-time-when-the-network-becomes-idle
 deutsche-bank|two-sum
+deutsche-bank|valid-anagram
 devrev|check-if-array-pairs-are-divisible-by-k
 devrev|count-square-submatrices-with-all-ones
 devrev|lfu-cache
@@ -6155,6 +6285,8 @@ dp-world|group-anagrams
 dp-world|longest-palindromic-substring
 dp-world|longest-substring-without-repeating-characters
 dp-world|maximal-square
+dp-world|merge-sorted-array
+dp-world|min-stack
 dp-world|minimum-window-substring
 dp-world|rabbits-in-forest
 dp-world|search-in-rotated-sorted-array
@@ -6209,6 +6341,7 @@ dunzo|number-of-ways-to-form-a-target-string-given-a-dictionary
 dunzo|stone-game-vii
 dunzo|ways-to-make-a-fair-array
 duolingo|encrypt-and-decrypt-strings
+duolingo|grid-teleportation-traversal
 duolingo|k-radius-subarray-averages
 duolingo|longest-increasing-path-in-a-matrix
 duolingo|minimum-number-of-people-to-teach
@@ -6229,11 +6362,14 @@ ebay|block-placement-queries
 ebay|clone-graph
 ebay|concatenated-words
 ebay|course-schedule
+ebay|daily-temperatures
 ebay|decode-string
 ebay|design-a-stack-with-increment-operation
 ebay|design-skiplist
+ebay|diameter-of-binary-tree
 ebay|find-median-from-data-stream
 ebay|find-peak-element
+ebay|gas-station
 ebay|generate-parentheses
 ebay|group-anagrams
 ebay|interleaving-string
@@ -6254,11 +6390,13 @@ ebay|minimize-maximum-pair-sum-in-array
 ebay|minimize-result-by-adding-parentheses-to-expression
 ebay|minimum-knight-moves
 ebay|minimum-window-subsequence
+ebay|n-queens
 ebay|nearest-exit-from-entrance-in-maze
 ebay|next-greater-element-iii
 ebay|number-of-islands
 ebay|open-the-lock
 ebay|palindrome-linked-list
+ebay|partition-array-into-two-arrays-to-minimize-sum-difference
 ebay|partition-equal-subset-sum
 ebay|powx-n
 ebay|product-of-array-except-self
@@ -6287,6 +6425,7 @@ ebay|top-k-frequent-words
 ebay|two-sum
 ebay|valid-palindrome-ii
 ebay|valid-parentheses
+ebay|valid-parenthesis-string
 ebay|walls-and-gates
 ebay|word-ladder
 ebay|word-search
@@ -6297,18 +6436,22 @@ envoy|maximum-population-year
 epam-systems|3sum
 epam-systems|add-two-numbers
 epam-systems|best-time-to-buy-and-sell-stock
+epam-systems|container-with-most-water
 epam-systems|count-salary-categories
 epam-systems|counter
+epam-systems|daily-temperatures
 epam-systems|decode-ways
 epam-systems|duplicate-emails
 epam-systems|edit-distance
 epam-systems|find-first-and-last-position-of-element-in-sorted-array
+epam-systems|find-missing-observations
 epam-systems|first-missing-positive
 epam-systems|first-unique-character-in-a-string
 epam-systems|generate-parentheses
 epam-systems|group-anagrams
 epam-systems|house-robber
 epam-systems|kth-largest-element-in-an-array
+epam-systems|linked-list-cycle
 epam-systems|longest-common-prefix
 epam-systems|longest-consecutive-sequence
 epam-systems|longest-increasing-path-in-a-matrix
@@ -6354,6 +6497,7 @@ epic-games|spiral-matrix
 epic-systems|additive-number
 epic-systems|angle-between-hands-of-a-clock
 epic-systems|bulls-and-cows
+epic-systems|count-and-say
 epic-systems|count-primes
 epic-systems|letter-combinations-of-a-phone-number
 epic-systems|longest-increasing-path-in-a-matrix
@@ -6411,6 +6555,7 @@ expedia|maximum-palindromes-after-operations
 expedia|maximum-points-you-can-obtain-from-cards
 expedia|meeting-rooms-ii
 expedia|merge-intervals
+expedia|minimum-absolute-difference
 expedia|minimum-number-of-arrows-to-burst-balloons
 expedia|minimum-number-of-chairs-in-a-waiting-room
 expedia|minimum-number-of-swaps-to-make-the-string-balanced
@@ -6475,7 +6620,9 @@ fico|count-prefix-and-suffix-pairs-i
 fidelity|angle-between-hands-of-a-clock
 fidelity|first-unique-character-in-a-string
 fidelity|longest-common-prefix
+fidelity|minimum-path-sum
 fidelity|modify-the-matrix
+fidelity|two-sum
 fidelity|valid-anagram
 fidelity|valid-palindrome
 fidessa|fair-candy-swap
@@ -6506,6 +6653,7 @@ flipkart|amount-of-time-for-binary-tree-to-be-infected
 flipkart|asteroid-collision
 flipkart|best-time-to-buy-and-sell-stock
 flipkart|binary-tree-maximum-path-sum
+flipkart|binary-tree-zigzag-level-order-traversal
 flipkart|boats-to-save-people
 flipkart|candy
 flipkart|capacity-to-ship-packages-within-d-days
@@ -6790,6 +6938,7 @@ goldman-sachs|design-circular-deque
 goldman-sachs|design-circular-queue
 goldman-sachs|design-event-manager
 goldman-sachs|design-hashmap
+goldman-sachs|design-parking-system
 goldman-sachs|design-underground-system
 goldman-sachs|determine-if-two-events-have-conflict
 goldman-sachs|diameter-of-n-ary-tree
@@ -6830,6 +6979,7 @@ goldman-sachs|house-robber
 goldman-sachs|identify-the-largest-outlier-in-an-array
 goldman-sachs|implement-stack-using-queues
 goldman-sachs|implement-trie-prefix-tree
+goldman-sachs|insert-delete-getrandom-o1
 goldman-sachs|integer-to-english-words
 goldman-sachs|integer-to-roman
 goldman-sachs|intersection-of-two-linked-lists
@@ -6888,8 +7038,10 @@ goldman-sachs|merge-sorted-array
 goldman-sachs|merge-two-sorted-lists
 goldman-sachs|min-stack
 goldman-sachs|minimum-cost-homecoming-of-a-robot-in-a-grid
+goldman-sachs|minimum-cost-to-connect-sticks
 goldman-sachs|minimum-cost-to-reach-city-with-discounts
 goldman-sachs|minimum-falling-path-sum
+goldman-sachs|minimum-height-trees
 goldman-sachs|minimum-increment-to-make-array-unique
 goldman-sachs|minimum-initial-energy-to-finish-tasks
 goldman-sachs|minimum-insertion-steps-to-make-a-string-palindrome
@@ -6906,6 +7058,7 @@ goldman-sachs|minimum-value-to-get-positive-step-by-step-sum
 goldman-sachs|minimum-window-substring
 goldman-sachs|missing-number
 goldman-sachs|monotone-increasing-digits
+goldman-sachs|most-stones-removed-with-same-row-or-column
 goldman-sachs|move-zeroes
 goldman-sachs|n-queens
 goldman-sachs|next-greater-element-i
@@ -6920,6 +7073,7 @@ goldman-sachs|open-the-lock
 goldman-sachs|optimal-account-balancing
 goldman-sachs|pairs-of-songs-with-total-durations-divisible-by-60
 goldman-sachs|palindrome-pairs
+goldman-sachs|palindrome-partitioning
 goldman-sachs|palindromic-substrings
 goldman-sachs|parallel-courses-iii
 goldman-sachs|parsing-a-boolean-expression
@@ -7188,6 +7342,7 @@ google|buy-two-chocolates
 google|cache-with-time-limit
 google|calculate-compressed-mean
 google|calculate-delayed-arrival-time
+google|calculate-digit-sum-of-a-string
 google|calculate-money-in-leetcode-bank
 google|calculate-special-bonus
 google|camelcase-matching
@@ -7218,6 +7373,7 @@ google|check-if-a-parentheses-string-can-be-valid
 google|check-if-a-string-contains-all-binary-codes-of-size-k
 google|check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence
 google|check-if-all-1s-are-at-least-length-k-places-away
+google|check-if-all-as-appears-before-all-bs
 google|check-if-all-characters-have-equal-number-of-occurrences
 google|check-if-array-is-good
 google|check-if-array-is-sorted-and-rotated
@@ -7291,6 +7447,7 @@ google|concatenation-of-consecutive-binary-numbers
 google|confirmation-rate
 google|confusing-number
 google|confusing-number-ii
+google|consecutive-characters
 google|consecutive-numbers
 google|consecutive-numbers-sum
 google|constrained-subsequence-sum
@@ -7346,6 +7503,7 @@ google|count-commas-in-range-ii
 google|count-complete-subarrays-in-an-array
 google|count-complete-tree-nodes
 google|count-covered-buildings
+google|count-days-spent-together
 google|count-days-without-meetings
 google|count-different-palindromic-subsequences
 google|count-distinct-integers-after-removing-zeros
@@ -7459,6 +7617,7 @@ google|count-vowel-substrings-of-a-string
 google|count-ways-to-build-good-strings
 google|count-ways-to-distribute-candies
 google|count-words-obtained-after-adding-a-letter
+google|count-zero-request-servers
 google|counter
 google|counter-ii
 google|counting-bits
@@ -7473,6 +7632,7 @@ google|cousins-in-binary-tree
 google|cousins-in-binary-tree-ii
 google|cracking-the-safe
 google|create-a-dataframe-from-list
+google|create-a-new-column
 google|create-binary-tree-from-descriptions
 google|create-hello-world-function
 google|create-maximum-number
@@ -7530,6 +7690,7 @@ google|design-a-text-editor
 google|design-add-and-search-words-data-structure
 google|design-an-atm-machine
 google|design-auction-system
+google|design-authentication-manager
 google|design-browser-history
 google|design-circular-deque
 google|design-circular-queue
@@ -7607,6 +7768,7 @@ google|domino-and-tromino-tiling
 google|dot-product-of-two-sparse-vectors
 google|dota2-senate
 google|double-a-number-represented-as-a-linked-list
+google|drop-duplicate-rows
 google|dungeon-game
 google|duplicate-emails
 google|duplicate-zeros
@@ -7759,6 +7921,7 @@ google|find-students-who-improved
 google|find-subarrays-with-equal-sum
 google|find-subsequence-of-length-k-with-the-largest-sum
 google|find-substring-with-given-hash-value
+google|find-subtree-sizes-after-changes
 google|find-target-indices-after-sorting-array
 google|find-the-celebrity
 google|find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance
@@ -8077,6 +8240,7 @@ google|lonely-pixel-i
 google|lonely-pixel-ii
 google|long-pressed-name
 google|longest-absolute-file-path
+google|longest-arithmetic-sequence-after-changing-at-most-one-element
 google|longest-arithmetic-subsequence
 google|longest-arithmetic-subsequence-of-given-difference
 google|longest-balanced-subarray-i
@@ -8166,6 +8330,7 @@ google|make-string-a-subsequence-using-cyclic-increments
 google|make-sum-divisible-by-p
 google|make-the-string-great
 google|make-the-xor-of-all-segments-equal-to-zero
+google|make-three-strings-equal
 google|making-a-large-island
 google|managers-with-at-least-5-direct-reports
 google|manhattan-distances-of-all-arrangements-of-pieces
@@ -8173,6 +8338,7 @@ google|map-of-highest-peak
 google|map-sum-pairs
 google|market-analysis-i
 google|masking-personal-information
+google|match-substring-after-replacement
 google|matchsticks-to-square
 google|matrix-block-sum
 google|matrix-diagonal-sum
@@ -8265,6 +8431,7 @@ google|maximum-good-subarray-sum
 google|maximum-height-by-stacking-cuboids
 google|maximum-height-of-a-triangle
 google|maximum-ice-cream-bars
+google|maximum-k-to-sort-a-permutation
 google|maximum-length-of-a-concatenated-string-with-unique-characters
 google|maximum-length-of-pair-chain
 google|maximum-length-of-repeated-subarray
@@ -8285,6 +8452,7 @@ google|maximum-number-of-events-that-can-be-attended-ii
 google|maximum-number-of-fish-in-a-grid
 google|maximum-number-of-groups-entering-a-competition
 google|maximum-number-of-groups-getting-fresh-donuts
+google|maximum-number-of-items-from-sale-i
 google|maximum-number-of-k-divisible-components
 google|maximum-number-of-moves-in-a-grid
 google|maximum-number-of-moves-to-kill-all-pawns
@@ -8437,6 +8605,7 @@ google|minimum-array-changes-to-make-differences-equal
 google|minimum-array-end
 google|minimum-array-sum
 google|minimum-ascii-delete-sum-for-two-strings
+google|minimum-average-difference
 google|minimum-average-of-smallest-and-largest-elements
 google|minimum-bit-flips-to-convert-number
 google|minimum-bitwise-or-from-grid
@@ -8452,6 +8621,7 @@ google|minimum-cost-to-connect-two-groups-of-points
 google|minimum-cost-to-convert-string-i
 google|minimum-cost-to-convert-string-ii
 google|minimum-cost-to-cut-a-stick
+google|minimum-cost-to-divide-array-into-subarrays
 google|minimum-cost-to-hire-k-workers
 google|minimum-cost-to-make-array-equal
 google|minimum-cost-to-make-array-equalindromic
@@ -8502,12 +8672,14 @@ google|minimum-interval-to-include-each-query
 google|minimum-jumps-to-reach-end-via-prime-teleportation
 google|minimum-k-to-reduce-array-within-limit
 google|minimum-knight-moves
+google|minimum-length-of-anagram-concatenation
 google|minimum-limit-of-balls-in-a-bag
 google|minimum-lines-to-represent-a-line-chart
 google|minimum-moves-to-clean-the-classroom
 google|minimum-moves-to-convert-string
 google|minimum-moves-to-equal-array-elements
 google|minimum-moves-to-equal-array-elements-ii
+google|minimum-moves-to-equal-array-elements-iii
 google|minimum-moves-to-make-array-complementary
 google|minimum-moves-to-move-a-box-to-their-target-location
 google|minimum-moves-to-spread-stones-over-grid
@@ -8520,6 +8692,7 @@ google|minimum-number-of-days-to-eat-n-oranges
 google|minimum-number-of-days-to-make-m-bouquets
 google|minimum-number-of-flips-to-make-binary-grid-palindromic-ii
 google|minimum-number-of-flips-to-make-the-binary-string-alternating
+google|minimum-number-of-food-buckets-to-feed-the-hamsters
 google|minimum-number-of-increments-on-subarrays-to-form-a-target-array
 google|minimum-number-of-k-consecutive-bit-flips
 google|minimum-number-of-moves-to-seat-everyone
@@ -8556,11 +8729,14 @@ google|minimum-operations-to-make-array-sum-divisible-by-k
 google|minimum-operations-to-make-array-values-equal-to-k
 google|minimum-operations-to-make-binary-array-elements-equal-to-one-i
 google|minimum-operations-to-make-character-frequencies-equal
+google|minimum-operations-to-make-elements-within-k-subarrays-equal
 google|minimum-operations-to-make-every-element-palindromic
 google|minimum-operations-to-make-the-array-increasing
 google|minimum-operations-to-make-the-integer-zero
 google|minimum-operations-to-reduce-an-integer-to-0
 google|minimum-operations-to-reduce-x-to-zero
+google|minimum-operations-to-sort-a-permutation
+google|minimum-operations-to-sort-a-string
 google|minimum-operations-to-transform-array-into-alternating-prime
 google|minimum-pair-removal-to-sort-array-i
 google|minimum-pair-removal-to-sort-array-ii
@@ -8773,7 +8949,9 @@ google|palindrome-pairs
 google|palindrome-partitioning
 google|palindrome-partitioning-ii
 google|palindrome-permutation
+google|palindromic-path-queries-in-a-tree
 google|palindromic-substrings
+google|pancake-sorting
 google|parallel-courses
 google|parallel-courses-ii
 google|parallel-courses-iii
@@ -8962,6 +9140,7 @@ google|repeated-dna-sequences
 google|repeated-string-match
 google|repeated-substring-pattern
 google|replace-all-digits-with-characters
+google|replace-elements-in-an-array
 google|replace-elements-with-greatest-element-on-right-side
 google|replace-employee-id-with-the-unique-identifier
 google|replace-non-coprime-numbers-in-array
@@ -9078,6 +9257,7 @@ google|shortest-path-in-binary-matrix
 google|shortest-path-to-get-all-keys
 google|shortest-path-visiting-all-nodes
 google|shortest-path-with-alternating-colors
+google|shortest-path-with-at-most-k-consecutive-identical-characters
 google|shortest-string-that-contains-three-strings
 google|shortest-subarray-to-be-removed-to-make-array-sorted
 google|shortest-subarray-with-or-at-least-k-ii
@@ -9189,6 +9369,7 @@ google|stone-game-iv
 google|stone-game-v
 google|stone-game-vii
 google|stone-game-viii
+google|stone-removal-game
 google|strange-printer
 google|strange-printer-ii
 google|stream-of-characters
@@ -9234,6 +9415,7 @@ google|sum-of-all-odd-length-subarrays
 google|sum-of-all-subset-xor-totals
 google|sum-of-beautiful-subsequences
 google|sum-of-beauty-of-all-substrings
+google|sum-of-consecutive-subarrays
 google|sum-of-digit-differences-of-all-pairs
 google|sum-of-digits-in-base-k
 google|sum-of-digits-of-string-after-convert
@@ -9250,6 +9432,7 @@ google|sum-of-perfect-square-ancestors
 google|sum-of-prefix-scores-of-strings
 google|sum-of-root-to-leaf-binary-numbers
 google|sum-of-scores-of-built-strings
+google|sum-of-sortable-integers
 google|sum-of-square-numbers
 google|sum-of-squares-of-special-elements
 google|sum-of-subarray-minimums
@@ -9353,6 +9536,7 @@ google|two-sum-iv-input-is-a-bst
 google|type-of-triangle
 google|ugly-number
 google|ugly-number-ii
+google|ugly-number-iii
 google|uncommon-words-from-two-sentences
 google|uncrossed-lines
 google|unique-3-digit-even-numbers
@@ -9454,6 +9638,7 @@ grab|jump-game-ii
 grab|longest-palindromic-substring
 grab|minimum-cost-for-tickets
 grab|minimum-number-of-food-buckets-to-feed-the-hamsters
+grab|number-of-islands
 grab|number-of-steps-to-reduce-a-number-in-binary-representation-to-one
 grab|reconstruct-a-2-row-binary-matrix
 grab|repeated-substring-pattern
@@ -9463,6 +9648,7 @@ grab|two-sum
 grab|valid-parentheses
 grammarly|check-if-a-string-contains-all-binary-codes-of-size-k
 grammarly|climbing-stairs
+grammarly|copy-list-with-random-pointer
 grammarly|decode-the-slanted-ciphertext
 grammarly|evaluate-reverse-polish-notation
 grammarly|generate-parentheses
@@ -9588,6 +9774,7 @@ hcl|palindromic-substrings
 hcl|reverse-string
 hcl|reverse-words-in-a-string
 hcl|second-highest-salary
+hcl|single-number
 hcl|trapping-rain-water
 hcl|two-sum
 hcl|valid-palindrome
@@ -9718,6 +9905,7 @@ ibm|boats-to-save-people
 ibm|candy
 ibm|check-if-a-parentheses-string-can-be-valid
 ibm|check-if-array-is-sorted-and-rotated
+ibm|check-whether-two-strings-are-almost-equivalent
 ibm|climbing-stairs
 ibm|coin-change
 ibm|combinations
@@ -9729,6 +9917,7 @@ ibm|count-pairs-of-similar-strings
 ibm|count-the-number-of-incremovable-subarrays-ii
 ibm|count-vowel-strings-in-ranges
 ibm|count-ways-to-group-overlapping-ranges
+ibm|count-zero-request-servers
 ibm|course-schedule-ii
 ibm|degree-of-an-array
 ibm|delete-and-earn
@@ -9772,6 +9961,7 @@ ibm|integer-to-roman
 ibm|intersection-of-two-arrays
 ibm|intersection-of-two-arrays-ii
 ibm|jump-game-ii
+ibm|k-diff-pairs-in-an-array
 ibm|koko-eating-bananas
 ibm|kth-largest-element-in-an-array
 ibm|kth-missing-positive-number
@@ -9787,6 +9977,7 @@ ibm|lexicographically-smallest-string-after-substring-operation
 ibm|linked-list-cycle
 ibm|linked-list-cycle-ii
 ibm|longest-common-prefix
+ibm|longest-common-subsequence
 ibm|longest-consecutive-sequence
 ibm|longest-increasing-subsequence
 ibm|longest-mountain-in-array
@@ -9893,6 +10084,7 @@ ibm|simplify-path
 ibm|single-threaded-cpu
 ibm|sliding-window-maximum
 ibm|smallest-missing-non-negative-integer-after-operations
+ibm|snake-in-matrix
 ibm|sort-characters-by-frequency
 ibm|sort-colors
 ibm|sort-the-students-by-their-kth-score
@@ -9925,8 +10117,10 @@ iit-bombay|find-the-index-of-the-first-occurrence-in-a-string
 iit-bombay|score-after-flipping-matrix
 imc|asteroid-collision
 imc|design-a-stack-with-increment-operation
+imc|design-tic-tac-toe
 imc|find-the-safest-path-in-a-grid
 imc|lfu-cache
+imc|max-chunks-to-make-sorted-ii
 imc|maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold
 imc|min-stack
 imc|minimum-knight-moves
@@ -9944,6 +10138,7 @@ indeed|check-if-every-row-and-column-contains-all-numbers
 indeed|find-players-with-zero-or-one-losses
 indeed|merge-k-sorted-lists
 indeed|minimum-cost-to-split-an-array
+indeed|minimum-knight-moves
 indeed|minimum-moves-to-equal-array-elements
 indeed|moving-average-from-data-stream
 indeed|sum-of-even-numbers-after-queries
@@ -9957,6 +10152,7 @@ info-edge|longest-palindromic-substring
 info-edge|sort-colors
 info-edge|subrectangle-queries
 info-edge|two-out-of-three
+info-edge|valid-parentheses
 informatica|jump-game
 informatica|min-stack
 informatica|rotting-oranges
@@ -9966,6 +10162,7 @@ infosys|4sum
 infosys|add-binary
 infosys|add-digits
 infosys|add-two-numbers
+infosys|assign-cookies
 infosys|asteroid-collision
 infosys|average-time-of-process-per-machine
 infosys|basic-calculator
@@ -9982,9 +10179,11 @@ infosys|burst-balloons
 infosys|can-convert-string-in-k-moves
 infosys|can-place-flowers
 infosys|candy
+infosys|capacity-to-ship-packages-within-d-days
 infosys|car-fleet
 infosys|car-pooling
 infosys|check-if-array-is-sorted-and-rotated
+infosys|cherry-pickup
 infosys|climbing-stairs
 infosys|coin-change
 infosys|coin-change-ii
@@ -10005,6 +10204,7 @@ infosys|count-of-smaller-numbers-after-self
 infosys|count-pairs-that-form-a-complete-day-i
 infosys|count-the-number-of-ideal-arrays
 infosys|course-schedule
+infosys|crawler-log-folder
 infosys|create-a-dataframe-from-list
 infosys|daily-temperatures
 infosys|decode-ways
@@ -10015,6 +10215,7 @@ infosys|delete-operation-for-two-strings
 infosys|department-top-three-salaries
 infosys|determine-the-minimum-sum-of-a-k-avoiding-array
 infosys|divisible-game
+infosys|domino-and-tromino-tiling
 infosys|eat-pizzas
 infosys|edit-distance
 infosys|employees-earning-more-than-their-managers
@@ -10040,10 +10241,12 @@ infosys|generate-parentheses
 infosys|good-subsequence-queries
 infosys|greatest-common-divisor-of-strings
 infosys|group-anagrams
+infosys|happy-number
 infosys|house-robber
 infosys|house-robber-ii
 infosys|implement-queue-using-stacks
 infosys|integer-break
+infosys|integer-to-english-words
 infosys|integer-to-roman
 infosys|intersection-of-two-arrays
 infosys|is-subsequence
@@ -10060,6 +10263,7 @@ infosys|largest-number-after-mutating-substring
 infosys|largest-rectangle-in-histogram
 infosys|last-stone-weight-ii
 infosys|lemonade-change
+infosys|length-of-the-longest-subsequence-that-sums-to-target
 infosys|letter-combinations-of-a-phone-number
 infosys|linked-list-cycle
 infosys|linked-list-cycle-ii
@@ -10068,6 +10272,7 @@ infosys|longest-common-prefix
 infosys|longest-common-subsequence
 infosys|longest-consecutive-sequence
 infosys|longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
+infosys|longest-even-odd-subarray-with-threshold
 infosys|longest-ideal-subsequence
 infosys|longest-increasing-path-in-a-matrix
 infosys|longest-increasing-subsequence
@@ -10093,6 +10298,7 @@ infosys|maximum-depth-of-binary-tree
 infosys|maximum-good-subtree-score
 infosys|maximum-number-of-consecutive-values-you-can-make
 infosys|maximum-number-of-k-divisible-components
+infosys|maximum-number-of-vowels-in-a-substring-of-given-length
 infosys|maximum-or
 infosys|maximum-points-you-can-obtain-from-cards
 infosys|maximum-product-after-k-increments
@@ -10108,6 +10314,7 @@ infosys|maximum-sum-of-3-non-overlapping-subarrays
 infosys|maximum-sum-of-subsequence-with-non-adjacent-elements
 infosys|maximum-total-value
 infosys|maximum-units-on-a-truck
+infosys|maximum-value-of-an-ordered-triplet-ii
 infosys|maximum-walls-destroyed-by-robots
 infosys|median-of-two-sorted-arrays
 infosys|merge-intervals
@@ -10123,6 +10330,7 @@ infosys|minimum-cost-to-move-chips-to-the-same-position
 infosys|minimum-difference-in-sums-after-removal-of-elements
 infosys|minimum-difficulty-of-a-job-schedule
 infosys|minimum-moves-to-equal-array-elements
+infosys|minimum-number-of-arrows-to-burst-balloons
 infosys|minimum-number-of-increments-on-subarrays-to-form-a-target-array
 infosys|minimum-number-of-refueling-stops
 infosys|minimum-number-of-swaps-to-make-the-string-balanced
@@ -10134,6 +10342,7 @@ infosys|minimum-reverse-operations
 infosys|minimum-sideway-jumps
 infosys|minimum-size-subarray-sum
 infosys|minimum-speed-to-arrive-on-time
+infosys|minimum-swaps-to-make-sequences-increasing
 infosys|minimum-total-cost-to-process-all-elements
 infosys|minimum-total-distance-traveled
 infosys|minimum-window-substring
@@ -10146,7 +10355,9 @@ infosys|number-of-beautiful-integers-in-the-range
 infosys|number-of-different-subsequences-gcds
 infosys|number-of-flowers-in-full-bloom
 infosys|number-of-islands
+infosys|number-of-music-playlists
 infosys|number-of-nodes-with-value-one
+infosys|number-of-sub-arrays-with-odd-sum
 infosys|number-of-subsequences-that-satisfy-the-given-sum-condition
 infosys|odd-even-linked-list
 infosys|palindrome-linked-list
@@ -10154,6 +10365,7 @@ infosys|palindrome-number
 infosys|palindrome-partitioning
 infosys|palindrome-partitioning-ii
 infosys|partition-array-for-maximum-sum
+infosys|partition-array-into-two-arrays-to-minimize-sum-difference
 infosys|partition-equal-subset-sum
 infosys|partition-labels
 infosys|pascals-triangle
@@ -10171,6 +10383,7 @@ infosys|remove-all-occurrences-of-a-substring
 infosys|remove-digit-from-number-to-maximize-result
 infosys|remove-duplicates-from-sorted-array
 infosys|remove-element
+infosys|remove-zero-sum-consecutive-nodes-from-linked-list
 infosys|reorder-list
 infosys|reorganize-string
 infosys|replace-employee-id-with-the-unique-identifier
@@ -10209,12 +10422,14 @@ infosys|stone-game-iv
 infosys|stone-game-v
 infosys|stone-game-viii
 infosys|string-to-integer-atoi
+infosys|student-attendance-record-ii
 infosys|subarray-product-less-than-k
 infosys|subarray-sum-equals-k
 infosys|subarrays-with-k-different-integers
 infosys|subsets
 infosys|substring-with-concatenation-of-all-words
 infosys|sum-of-beautiful-subsequences
+infosys|sum-of-distances
 infosys|sum-of-subarray-minimums
 infosys|symmetric-tree
 infosys|task-scheduler
@@ -10247,7 +10462,9 @@ inmobi|koko-eating-bananas
 inmobi|lexicographically-maximum-mex-array
 inmobi|longest-repeating-character-replacement
 inmobi|longest-valid-parentheses
+inmobi|lru-cache
 inmobi|maximum-number-of-robots-within-budget
+inmobi|minimize-the-total-price-of-the-trips
 inmobi|minimum-time-to-transport-all-individuals
 inmobi|partition-labels
 inmobi|reach-a-number
@@ -10317,6 +10534,7 @@ intercom|tweet-counts-per-frequency
 intuit|132-pattern
 intuit|3sum
 intuit|alien-dictionary
+intuit|basic-calculator
 intuit|basic-calculator-iii
 intuit|basic-calculator-iv
 intuit|best-time-to-buy-and-sell-stock
@@ -10536,6 +10754,7 @@ jio|group-anagrams
 jio|maximize-the-number-of-target-nodes-after-connecting-trees-i
 jio|maximize-the-number-of-target-nodes-after-connecting-trees-ii
 jio|reverse-linked-list
+jio|subarray-product-less-than-k
 jio|two-sum
 josh-technology|all-nodes-distance-k-in-binary-tree
 josh-technology|binary-tree-level-order-traversal
@@ -10684,6 +10903,7 @@ juspay|find-closest-node-to-given-two-nodes
 juspay|gas-station
 juspay|largest-color-value-in-a-directed-graph
 juspay|longest-cycle-in-a-graph
+juspay|longest-palindromic-substring
 juspay|longest-subsequence-with-decreasing-adjacent-difference
 juspay|longest-substring-without-repeating-characters
 juspay|maximum-product-subarray
@@ -10796,6 +11016,7 @@ linkedin|binary-search-tree-iterator
 linkedin|binary-tree-level-order-traversal
 linkedin|binary-tree-upside-down
 linkedin|binary-tree-zigzag-level-order-traversal
+linkedin|break-a-palindrome
 linkedin|building-h2o
 linkedin|bulb-switcher
 linkedin|can-i-win
@@ -10893,6 +11114,7 @@ linkedin|maximum-product-subarray
 linkedin|maximum-profit-in-job-scheduling
 linkedin|maximum-subarray
 linkedin|median-of-two-sorted-arrays
+linkedin|memoize
 linkedin|merge-intervals
 linkedin|merge-k-sorted-lists
 linkedin|merge-sorted-array
@@ -10929,6 +11151,7 @@ linkedin|powx-n
 linkedin|process-tasks-using-servers
 linkedin|product-of-array-except-self
 linkedin|random-pick-with-weight
+linkedin|remove-colored-pieces-if-both-neighbors-are-the-same-color
 linkedin|reorder-list
 linkedin|repeated-dna-sequences
 linkedin|reverse-integer
@@ -10943,6 +11166,7 @@ linkedin|search-in-rotated-sorted-array
 linkedin|search-in-rotated-sorted-array-ii
 linkedin|second-minimum-node-in-a-binary-tree
 linkedin|serialize-and-deserialize-binary-tree
+linkedin|shortest-path-in-a-hidden-grid
 linkedin|shortest-word-distance
 linkedin|shortest-word-distance-ii
 linkedin|shortest-word-distance-iii
@@ -10995,6 +11219,7 @@ lti|count-zero-request-servers
 lti|fibonacci-number
 lti|longest-substring-without-repeating-characters
 lti|maximum-white-tiles-covered-by-a-carpet
+lti|merge-sorted-array
 lti|move-zeroes
 lti|palindrome-number
 lti|reverse-integer
@@ -11074,6 +11299,7 @@ makemytrip|multiply-strings
 makemytrip|product-of-array-except-self
 makemytrip|reachable-nodes-with-restrictions
 makemytrip|regular-expression-matching
+makemytrip|restore-ip-addresses
 makemytrip|reverse-nodes-in-k-group
 makemytrip|search-a-2d-matrix-ii
 makemytrip|sliding-window-maximum
@@ -11324,6 +11550,7 @@ meta|arranging-coins
 meta|array-nesting
 meta|array-partition
 meta|array-prototype-last
+meta|array-reduce-transformation
 meta|article-views-i
 meta|assign-cookies
 meta|asteroid-collision
@@ -11352,6 +11579,7 @@ meta|best-time-to-buy-and-sell-stock-iii
 meta|best-time-to-buy-and-sell-stock-iv
 meta|best-time-to-buy-and-sell-stock-using-strategy
 meta|best-time-to-buy-and-sell-stock-v
+meta|best-time-to-buy-and-sell-stock-with-cooldown
 meta|best-time-to-buy-and-sell-stock-with-transaction-fee
 meta|big-countries
 meta|binary-prefix-divisible-by-5
@@ -11391,6 +11619,7 @@ meta|bulb-switcher
 meta|bulls-and-cows
 meta|burst-balloons
 meta|bus-routes
+meta|buy-two-chocolates
 meta|calculate-amount-paid-in-taxes
 meta|calculate-money-in-leetcode-bank
 meta|calculate-special-bonus
@@ -11409,10 +11638,13 @@ meta|check-completeness-of-a-binary-tree
 meta|check-if-a-parentheses-string-can-be-valid
 meta|check-if-a-string-contains-all-binary-codes-of-size-k
 meta|check-if-all-1s-are-at-least-length-k-places-away
+meta|check-if-all-as-appears-before-all-bs
+meta|check-if-all-characters-have-equal-number-of-occurrences
 meta|check-if-an-original-string-exists-given-two-encoded-strings
 meta|check-if-array-is-sorted-and-rotated
 meta|check-if-array-pairs-are-divisible-by-k
 meta|check-if-digits-are-equal-in-string-after-operations-i
+meta|check-if-it-is-a-good-array
 meta|check-if-n-and-its-double-exist
 meta|check-if-number-is-a-sum-of-powers-of-three
 meta|check-if-one-string-swap-can-make-strings-equal
@@ -11449,6 +11681,7 @@ meta|concatenation-of-array
 meta|confirmation-rate
 meta|consecutive-characters
 meta|consecutive-numbers
+meta|consecutive-numbers-sum
 meta|construct-binary-search-tree-from-preorder-traversal
 meta|construct-binary-tree-from-inorder-and-postorder-traversal
 meta|construct-binary-tree-from-preorder-and-inorder-traversal
@@ -11483,6 +11716,7 @@ meta|count-commas-in-range
 meta|count-commas-in-range-ii
 meta|count-complete-subarrays-in-an-array
 meta|count-complete-tree-nodes
+meta|count-days-spent-together
 meta|count-elements-with-maximum-frequency
 meta|count-equal-and-divisible-pairs-in-an-array
 meta|count-good-nodes-in-binary-tree
@@ -11542,6 +11776,7 @@ meta|count-triplets-that-can-form-two-arrays-of-equal-xor
 meta|count-unguarded-cells-in-the-grid
 meta|count-vowel-strings-in-ranges
 meta|count-ways-to-build-good-strings
+meta|count-zero-request-servers
 meta|counter
 meta|counting-bits
 meta|counting-words-with-a-given-prefix
@@ -11574,6 +11809,7 @@ meta|decode-ways-ii
 meta|decoded-string-at-index
 meta|defanging-an-ip-address
 meta|defuse-the-bomb
+meta|degree-of-an-array
 meta|delete-and-earn
 meta|delete-characters-to-make-fancy-string
 meta|delete-columns-to-make-sorted
@@ -11618,6 +11854,7 @@ meta|distant-barcodes
 meta|distinct-prime-factors-of-product-of-array
 meta|distinct-subsequences
 meta|distinct-subsequences-ii
+meta|distribute-candies
 meta|distribute-candies-among-children-ii
 meta|distribute-coins-in-binary-tree
 meta|distribute-elements-into-two-arrays-i
@@ -11649,6 +11886,7 @@ meta|evaluate-division
 meta|evaluate-reverse-polish-notation
 meta|even-odd-tree
 meta|event-emitter
+meta|excel-sheet-column-number
 meta|excel-sheet-column-title
 meta|exchange-seats
 meta|exclusive-time-of-functions
@@ -11685,6 +11923,7 @@ meta|find-duplicate-file-in-system
 meta|find-duplicate-subtrees
 meta|find-eventual-safe-states
 meta|find-first-and-last-position-of-element-in-sorted-array
+meta|find-greatest-common-divisor-of-array
 meta|find-if-array-can-be-sorted
 meta|find-if-path-exists-in-graph
 meta|find-in-mountain-array
@@ -11723,6 +11962,7 @@ meta|find-the-count-of-good-integers
 meta|find-the-degree-of-each-vertex
 meta|find-the-difference
 meta|find-the-difference-of-two-arrays
+meta|find-the-distance-value-between-two-arrays
 meta|find-the-duplicate-number
 meta|find-the-highest-altitude
 meta|find-the-index-of-the-first-occurrence-in-a-string
@@ -11813,6 +12053,7 @@ meta|group-the-people-given-the-group-size-they-belong-to
 meta|groups-of-special-equivalent-strings
 meta|grumpy-bookstore-owner
 meta|guess-number-higher-or-lower
+meta|guess-number-higher-or-lower-ii
 meta|guess-the-word
 meta|h-index
 meta|h-index-ii
@@ -11903,6 +12144,7 @@ meta|largest-plus-sign
 meta|largest-prime-from-consecutive-prime-sum
 meta|largest-rectangle-in-histogram
 meta|largest-submatrix-with-rearrangements
+meta|largest-sum-of-averages
 meta|last-day-where-you-can-still-cross
 meta|last-person-to-fit-in-the-bus
 meta|last-stone-weight
@@ -11932,6 +12174,7 @@ meta|linked-list-random-node
 meta|logger-rate-limiter
 meta|long-pressed-name
 meta|longest-absolute-file-path
+meta|longest-arithmetic-sequence-after-changing-at-most-one-element
 meta|longest-arithmetic-subsequence-of-given-difference
 meta|longest-balanced-substring-i
 meta|longest-balanced-substring-ii
@@ -12008,6 +12251,7 @@ meta|maximal-rectangle
 meta|maximal-square
 meta|maximize-active-section-with-trade-i
 meta|maximize-area-of-square-hole-in-grid
+meta|maximize-sum-of-array-after-k-negations
 meta|maximize-sum-of-squares-of-digits
 meta|maximize-the-confusion-of-an-exam
 meta|maximum-69-number
@@ -12039,6 +12283,7 @@ meta|maximum-frequency-of-an-element-after-performing-operations-i
 meta|maximum-frequency-stack
 meta|maximum-gap
 meta|maximum-height-by-stacking-cuboids
+meta|maximum-k-to-sort-a-permutation
 meta|maximum-length-of-a-concatenated-string-with-unique-characters
 meta|maximum-length-substring-with-two-occurrences
 meta|maximum-level-sum-of-a-binary-tree
@@ -12052,6 +12297,7 @@ meta|maximum-number-of-darts-inside-of-a-circular-dartboard
 meta|maximum-number-of-distinct-elements-after-operations
 meta|maximum-number-of-events-that-can-be-attended
 meta|maximum-number-of-fish-in-a-grid
+meta|maximum-number-of-items-from-sale-i
 meta|maximum-number-of-jumps-to-reach-the-last-index
 meta|maximum-number-of-non-overlapping-palindrome-substrings
 meta|maximum-number-of-occurrences-of-a-substring
@@ -12079,6 +12325,7 @@ meta|maximum-size-subarray-sum-equals-k
 meta|maximum-subarray
 meta|maximum-subarray-sum-with-length-divisible-by-k
 meta|maximum-subarray-sum-with-one-deletion
+meta|maximum-subarray-with-equal-products
 meta|maximum-sum-bst-in-binary-tree
 meta|maximum-sum-circular-subarray
 meta|maximum-sum-of-3-non-overlapping-subarrays
@@ -12158,6 +12405,7 @@ meta|minimum-jumps-to-reach-end-via-prime-teleportation
 meta|minimum-knight-moves
 meta|minimum-length-of-string-after-deleting-similar-ends
 meta|minimum-limit-of-balls-in-a-bag
+meta|minimum-money-required-before-transactions
 meta|minimum-moves-to-equal-array-elements
 meta|minimum-moves-to-make-array-complementary
 meta|minimum-moves-to-reach-target-score
@@ -12166,12 +12414,14 @@ meta|minimum-number-of-changes-to-make-binary-string-beautiful
 meta|minimum-number-of-coins-to-be-added
 meta|minimum-number-of-days-to-make-m-bouquets
 meta|minimum-number-of-flips-to-make-the-binary-string-alternating
+meta|minimum-number-of-food-buckets-to-feed-the-hamsters
 meta|minimum-number-of-increments-on-subarrays-to-form-a-target-array
 meta|minimum-number-of-k-consecutive-bit-flips
 meta|minimum-number-of-moves-to-seat-everyone
 meta|minimum-number-of-operations-to-make-array-empty
 meta|minimum-number-of-operations-to-make-elements-in-array-distinct
 meta|minimum-number-of-operations-to-move-all-balls-to-each-box
+meta|minimum-number-of-refueling-stops
 meta|minimum-number-of-removals-to-make-mountain-array
 meta|minimum-number-of-seconds-to-make-mountain-height-zero
 meta|minimum-number-of-swaps-to-make-the-string-balanced
@@ -12183,8 +12433,10 @@ meta|minimum-operations-to-make-a-uni-value-grid
 meta|minimum-operations-to-make-array-elements-zero
 meta|minimum-operations-to-make-array-sum-divisible-by-k
 meta|minimum-operations-to-make-binary-array-elements-equal-to-one-i
+meta|minimum-operations-to-make-elements-within-k-subarrays-equal
 meta|minimum-operations-to-make-the-integer-zero
 meta|minimum-operations-to-reduce-x-to-zero
+meta|minimum-operations-to-sort-a-string
 meta|minimum-pair-removal-to-sort-array-i
 meta|minimum-path-cost-in-a-hidden-grid
 meta|minimum-path-sum
@@ -12270,6 +12522,7 @@ meta|number-of-islands-ii
 meta|number-of-laser-beams-in-a-bank
 meta|number-of-longest-increasing-subsequence
 meta|number-of-matching-subsequences
+meta|number-of-music-playlists
 meta|number-of-operations-to-make-network-connected
 meta|number-of-pairs-satisfying-inequality
 meta|number-of-provinces
@@ -12360,6 +12613,7 @@ meta|prime-palindrome
 meta|prime-subtraction-operation
 meta|print-binary-tree
 meta|process-string-with-special-operations-ii
+meta|process-tasks-using-servers
 meta|product-of-array-except-self
 meta|product-of-the-last-k-numbers
 meta|product-of-two-run-length-encoded-arrays
@@ -12597,6 +12851,7 @@ meta|subarray-product-less-than-k
 meta|subarray-sum-equals-k
 meta|subarray-sums-divisible-by-k
 meta|subarrays-with-k-different-integers
+meta|subsequence-after-one-replacement
 meta|subsets
 meta|subsets-ii
 meta|substring-with-concatenation-of-all-words
@@ -12615,6 +12870,7 @@ meta|sum-of-k-mirror-numbers
 meta|sum-of-left-leaves
 meta|sum-of-nodes-with-even-valued-grandparent
 meta|sum-of-root-to-leaf-binary-numbers
+meta|sum-of-sortable-integers
 meta|sum-of-square-numbers
 meta|sum-of-subarray-minimums
 meta|sum-of-subarray-ranges
@@ -12742,6 +12998,7 @@ meta|word-search
 meta|word-search-ii
 meta|word-subsets
 meta|words-within-two-edits-of-dictionary
+meta|xor-operation-in-an-array
 meta|zero-array-transformation-ii
 meta|zero-array-transformation-iii
 meta|zigzag-conversion
@@ -12759,6 +13016,7 @@ microsoft|24-game
 microsoft|3sum
 microsoft|3sum-closest
 microsoft|3sum-smaller
+microsoft|3sum-with-multiplicity
 microsoft|4-keys-keyboard
 microsoft|4sum
 microsoft|4sum-ii
@@ -12767,6 +13025,7 @@ microsoft|actors-and-directors-who-cooperated-at-least-three-times
 microsoft|add-binary
 microsoft|add-digits
 microsoft|add-strings
+microsoft|add-to-array-form-of-integer
 microsoft|add-two-integers
 microsoft|add-two-numbers
 microsoft|add-two-numbers-ii
@@ -12993,6 +13252,7 @@ microsoft|count-subarrays-with-score-less-than-k
 microsoft|count-submatrices-with-equal-frequency-of-x-and-y
 microsoft|count-substrings-that-differ-by-one-character
 microsoft|count-symmetric-integers
+microsoft|count-the-digits-that-divide-a-number
 microsoft|count-the-number-of-complete-components
 microsoft|count-the-number-of-fair-pairs
 microsoft|count-the-number-of-good-subarrays
@@ -13086,12 +13346,14 @@ microsoft|different-ways-to-add-parentheses
 microsoft|digit-operations-to-make-two-integers-equal
 microsoft|display-the-first-three-rows
 microsoft|distance-to-a-cycle-in-undirected-graph
+microsoft|distant-barcodes
 microsoft|distinct-subsequences
 microsoft|distinct-subsequences-ii
 microsoft|distribute-coins-in-binary-tree
 microsoft|divide-an-array-into-subarrays-with-minimum-cost-i
 microsoft|divide-array-into-arrays-with-max-difference
 microsoft|divide-array-into-equal-pairs
+microsoft|divide-intervals-into-minimum-number-of-groups
 microsoft|divide-nodes-into-the-maximum-number-of-groups
 microsoft|divide-players-into-teams-of-equal-skill
 microsoft|divide-two-integers
@@ -13134,6 +13396,7 @@ microsoft|final-value-of-variable-after-performing-operations
 microsoft|find-a-peak-element-ii
 microsoft|find-all-anagrams-in-a-string
 microsoft|find-all-duplicates-in-an-array
+microsoft|find-all-groups-of-farmland
 microsoft|find-all-numbers-disappeared-in-an-array
 microsoft|find-all-possible-stable-binary-arrays-i
 microsoft|find-all-the-lonely-nodes
@@ -13143,6 +13406,7 @@ microsoft|find-building-where-alice-and-bob-can-meet
 microsoft|find-center-of-star-graph
 microsoft|find-closest-number-to-zero
 microsoft|find-common-characters
+microsoft|find-common-elements-between-two-arrays
 microsoft|find-customer-referee
 microsoft|find-duplicate-file-in-system
 microsoft|find-duplicate-subtrees
@@ -13175,6 +13439,7 @@ microsoft|find-resultant-array-after-removing-anagrams
 microsoft|find-right-interval
 microsoft|find-smallest-common-element-in-all-rows
 microsoft|find-smallest-letter-greater-than-target
+microsoft|find-subtree-sizes-after-changes
 microsoft|find-the-celebrity
 microsoft|find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance
 microsoft|find-the-closest-palindrome
@@ -13434,6 +13699,7 @@ microsoft|make-the-prefix-sum-non-negative
 microsoft|make-the-string-great
 microsoft|make-two-arrays-equal-by-reversing-subarrays
 microsoft|making-a-large-island
+microsoft|making-file-names-unique
 microsoft|managers-with-at-least-5-direct-reports
 microsoft|matrix-diagonal-sum
 microsoft|matrix-similarity-after-cyclic-shifts
@@ -13535,6 +13801,7 @@ microsoft|maximum-size-subarray-sum-equals-k
 microsoft|maximum-students-taking-exam
 microsoft|maximum-subarray
 microsoft|maximum-subarray-sum-with-one-deletion
+microsoft|maximum-subarray-with-equal-products
 microsoft|maximum-subgraph-score-in-a-tree
 microsoft|maximum-subsequence-score
 microsoft|maximum-subtree-of-the-same-color
@@ -13592,6 +13859,7 @@ microsoft|minimum-adjacent-swaps-for-k-consecutive-ones
 microsoft|minimum-amount-of-time-to-collect-garbage
 microsoft|minimum-area-rectangle
 microsoft|minimum-array-sum
+microsoft|minimum-average-difference
 microsoft|minimum-bit-flips-to-convert-number
 microsoft|minimum-changes-to-make-alternating-binary-string
 microsoft|minimum-common-value
@@ -13646,6 +13914,7 @@ microsoft|minimum-number-of-arrows-to-burst-balloons
 microsoft|minimum-number-of-changes-to-make-binary-string-beautiful
 microsoft|minimum-number-of-days-to-make-m-bouquets
 microsoft|minimum-number-of-flips-to-make-the-binary-string-alternating
+microsoft|minimum-number-of-food-buckets-to-feed-the-hamsters
 microsoft|minimum-number-of-increments-on-subarrays-to-form-a-target-array
 microsoft|minimum-number-of-moves-to-make-palindrome
 microsoft|minimum-number-of-operations-to-make-array-continuous
@@ -13666,8 +13935,10 @@ microsoft|minimum-operations-to-make-array-equal-to-target
 microsoft|minimum-operations-to-make-array-sum-divisible-by-k
 microsoft|minimum-operations-to-make-array-values-equal-to-k
 microsoft|minimum-operations-to-make-binary-array-elements-equal-to-one-i
+microsoft|minimum-operations-to-make-elements-within-k-subarrays-equal
 microsoft|minimum-operations-to-make-the-array-increasing
 microsoft|minimum-operations-to-reduce-an-integer-to-0
+microsoft|minimum-operations-to-sort-a-permutation
 microsoft|minimum-pair-removal-to-sort-array-i
 microsoft|minimum-pair-removal-to-sort-array-ii
 microsoft|minimum-path-sum
@@ -13675,6 +13946,7 @@ microsoft|minimum-penalty-for-a-shop
 microsoft|minimum-rectangles-to-cover-points
 microsoft|minimum-remove-to-make-valid-parentheses
 microsoft|minimum-score-after-removals-on-a-tree
+microsoft|minimum-score-by-changing-two-elements
 microsoft|minimum-score-of-a-path-between-two-cities
 microsoft|minimum-score-triangulation-of-polygon
 microsoft|minimum-sensors-to-cover-grid
@@ -13731,12 +14003,14 @@ microsoft|nth-highest-salary
 microsoft|number-of-1-bits
 microsoft|number-of-atoms
 microsoft|number-of-closed-islands
+microsoft|number-of-different-subsequences-gcds
 microsoft|number-of-digit-one
 microsoft|number-of-distinct-binary-strings-after-applying-operations
 microsoft|number-of-distinct-islands
 microsoft|number-of-divisible-triplet-sums
 microsoft|number-of-employees-who-met-the-target
 microsoft|number-of-enclaves
+microsoft|number-of-flowers-in-full-bloom
 microsoft|number-of-good-pairs
 microsoft|number-of-increasing-paths-in-a-grid
 microsoft|number-of-islands
@@ -13778,6 +14052,7 @@ microsoft|optimal-partition-of-string
 microsoft|pacific-atlantic-water-flow
 microsoft|paint-house
 microsoft|painting-a-grid-with-three-different-colors
+microsoft|pairs-of-songs-with-total-durations-divisible-by-60
 microsoft|palindrome-linked-list
 microsoft|palindrome-number
 microsoft|palindrome-pairs
@@ -14017,6 +14292,7 @@ microsoft|smallest-stable-index-ii
 microsoft|smallest-string-with-swaps
 microsoft|smallest-subarrays-with-maximum-bitwise-or
 microsoft|smallest-subsequence-of-distinct-characters
+microsoft|smallest-unique-subarray
 microsoft|smallest-value-of-the-rearranged-number
 microsoft|snakes-and-ladders
 microsoft|snapshot-array
@@ -14029,6 +14305,7 @@ microsoft|sort-characters-by-frequency
 microsoft|sort-colors
 microsoft|sort-even-and-odd-indices-independently
 microsoft|sort-integers-by-the-number-of-1-bits
+microsoft|sort-items-by-groups-respecting-dependencies
 microsoft|sort-list
 microsoft|sort-matrix-by-diagonals
 microsoft|sort-the-people
@@ -14070,6 +14347,7 @@ microsoft|subarray-sum-equals-k
 microsoft|subarray-sums-divisible-by-k
 microsoft|subarrays-with-k-different-integers
 microsoft|subdomain-visit-count
+microsoft|subsequence-after-one-replacement
 microsoft|subsequence-of-size-k-with-the-largest-even-sum
 microsoft|subsets
 microsoft|subsets-ii
@@ -14108,6 +14386,8 @@ microsoft|tag-validator
 microsoft|tallest-billboard
 microsoft|target-sum
 microsoft|task-scheduler
+microsoft|teemo-attacking
+microsoft|tenth-line
 microsoft|text-justification
 microsoft|the-dining-philosophers
 microsoft|the-k-th-lexicographical-string-of-all-happy-strings-of-length-n
@@ -14228,6 +14508,7 @@ millennium|broken-calculator
 millennium|collect-coins-in-a-tree
 millennium|count-palindromic-subsequences
 millennium|design-circular-queue
+millennium|find-median-from-data-stream
 millennium|find-the-smallest-divisor-given-a-threshold
 millennium|group-anagrams
 millennium|lru-cache
@@ -14404,6 +14685,7 @@ moveworks|minimum-replacements-to-sort-the-array
 moveworks|shortest-uncommon-substring-in-an-array
 moveworks|synonymous-sentences
 moveworks|text-justification
+moveworks|word-break
 moveworks|word-break-ii
 mphasis|longest-palindromic-substring
 msci|group-anagrams
@@ -14433,6 +14715,7 @@ nagarro|count-number-of-ways-to-place-houses
 nagarro|implement-stack-using-queues
 nagarro|linked-list-cycle
 nagarro|longest-substring-without-repeating-characters
+nagarro|remove-k-digits
 nagarro|smallest-pair-with-different-frequencies
 nagarro|sort-colors
 nagarro|using-a-robot-to-print-the-lexicographically-smallest-string
@@ -14448,10 +14731,15 @@ navan|lru-cache
 navan|paint-house
 navan|word-ladder
 naver|two-sum
+navi|diagonal-traverse
+navi|find-k-closest-elements
 navi|jump-game
+navi|jump-game-ii
 navi|minimize-the-maximum-difference-of-pairs
+navi|ones-and-zeroes
 navi|trapping-rain-water
 ncr|design-authentication-manager
+ncr|largest-sum-of-averages
 ncr|minimize-malware-spread
 ncr|number-of-people-aware-of-a-secret
 nebius|string-compression
@@ -14542,6 +14830,7 @@ nike|longest-substring-without-repeating-characters
 nike|longest-valid-parentheses
 nike|maximum-subarray
 nike|min-stack
+nike|missing-number
 nike|next-permutation
 nike|valid-parentheses
 nokia|check-if-it-is-a-good-array
@@ -14622,6 +14911,7 @@ nutanix|merge-intervals
 nutanix|merge-k-sorted-lists
 nutanix|min-cost-to-connect-all-points
 nutanix|minimum-cost-to-make-all-characters-equal
+nutanix|minimum-insertion-steps-to-make-a-string-palindrome
 nutanix|minimum-operations-to-halve-array-sum
 nutanix|minimum-processing-time
 nutanix|number-of-islands
@@ -14630,6 +14920,7 @@ nutanix|pacific-atlantic-water-flow
 nutanix|palindrome-partitioning-ii
 nutanix|partitioning-into-minimum-number-of-deci-binary-numbers
 nutanix|path-with-minimum-effort
+nutanix|remove-all-adjacent-duplicates-in-string-ii
 nutanix|remove-duplicate-letters
 nutanix|reverse-linked-list-ii
 nutanix|reverse-nodes-in-even-length-groups
@@ -14646,6 +14937,7 @@ nutanix|split-array-largest-sum
 nutanix|surrounded-regions
 nutanix|swap-for-longest-repeated-character-substring
 nutanix|task-scheduler
+nutanix|text-justification
 nutanix|top-k-frequent-elements
 nutanix|trapping-rain-water
 nutanix|valid-number
@@ -14658,6 +14950,7 @@ nvidia|add-two-numbers
 nvidia|add-two-numbers-ii
 nvidia|all-nodes-distance-k-in-binary-tree
 nvidia|all-possible-full-binary-trees
+nvidia|angle-between-hands-of-a-clock
 nvidia|asteroid-collision
 nvidia|best-time-to-buy-and-sell-stock
 nvidia|best-time-to-buy-and-sell-stock-ii
@@ -14801,18 +15094,21 @@ nvidia|valid-parentheses
 nvidia|word-pattern
 nykaa|largest-number
 nykaa|longest-valid-parentheses
+nykaa|max-consecutive-ones-iii
 nykaa|reverse-words-in-a-string
 nykaa|set-matrix-zeroes
 observeai|design-in-memory-file-system
 observeai|make-k-subarray-sums-equal
 odoo|majority-element
 odoo|min-stack
+odoo|same-tree
 odoo|valid-parentheses
 okta|alien-dictionary
 okta|all-nodes-distance-k-in-binary-tree
 okta|container-with-most-water
 okta|daily-temperatures
 okta|design-movie-rental-system
+okta|dota2-senate
 okta|find-median-from-data-stream
 okta|group-anagrams
 okta|insert-delete-getrandom-o1
@@ -14902,6 +15198,7 @@ optum|bank-account-summary
 optum|longest-common-subsequence
 optum|longest-substring-without-repeating-characters
 optum|maximum-subarray
+optum|number-of-islands
 optum|reverse-prefix-of-word
 optum|two-sum
 oracle|3sum
@@ -14911,6 +15208,7 @@ oracle|accounts-merge
 oracle|add-strings
 oracle|add-two-numbers
 oracle|add-two-numbers-ii
+oracle|alien-dictionary
 oracle|all-ancestors-of-a-node-in-a-directed-acyclic-graph
 oracle|all-nodes-distance-k-in-binary-tree
 oracle|asteroid-collision
@@ -14987,6 +15285,7 @@ oracle|divide-two-integers
 oracle|edit-distance
 oracle|encode-and-decode-strings
 oracle|evaluate-reverse-polish-notation
+oracle|find-all-anagrams-in-a-string
 oracle|find-all-duplicates-in-an-array
 oracle|find-first-and-last-position-of-element-in-sorted-array
 oracle|find-in-mountain-array
@@ -15046,6 +15345,7 @@ oracle|linked-list-cycle-ii
 oracle|logger-rate-limiter
 oracle|longest-common-prefix
 oracle|longest-consecutive-sequence
+oracle|longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
 oracle|longest-increasing-subsequence
 oracle|longest-mountain-in-array
 oracle|longest-palindromic-substring
@@ -15099,6 +15399,7 @@ oracle|minimum-insertion-steps-to-make-a-string-palindrome
 oracle|minimum-knight-moves
 oracle|minimum-number-of-increments-on-subarrays-to-form-a-target-array
 oracle|minimum-number-of-steps-to-make-two-strings-anagram
+oracle|minimum-number-of-taps-to-open-to-water-a-garden
 oracle|minimum-one-bit-operations-to-make-integers-zero
 oracle|minimum-operations-to-halve-array-sum
 oracle|minimum-remove-to-make-valid-parentheses
@@ -15204,6 +15505,7 @@ oracle|top-k-frequent-elements
 oracle|top-k-frequent-words
 oracle|trapping-rain-water
 oracle|trapping-rain-water-ii
+oracle|tree-node
 oracle|triangle
 oracle|two-sum
 oracle|two-sum-ii-input-array-is-sorted
@@ -15228,12 +15530,14 @@ oracle|zigzag-conversion
 oscar-health|checking-existence-of-edge-length-limited-paths-ii
 oscar-health|decode-ways
 oscar-health|design-hit-counter
+otter-ai|course-schedule-ii
 otter-ai|flatten-deeply-nested-array
 otter-ai|frog-jump
 otter-ai|the-number-of-the-smallest-unoccupied-chair
 otter-ai|trapping-rain-water-ii
 otter-ai|word-break
 oyo|3sum
+oyo|binary-tree-cameras
 oyo|copy-list-with-random-pointer
 oyo|furthest-building-you-can-reach
 oyo|house-robber-iii
@@ -15250,6 +15554,7 @@ ozon|longest-substring-without-repeating-characters
 ozon|merge-intervals
 ozon|min-stack
 ozon|monotonic-array
+ozon|number-of-islands
 ozon|squares-of-a-sorted-array
 ozon|two-sum
 ozon|valid-anagram
@@ -15315,6 +15620,7 @@ palo-alto-networks|merge-intervals
 palo-alto-networks|merge-sorted-array
 palo-alto-networks|merge-two-sorted-lists
 palo-alto-networks|min-stack
+palo-alto-networks|minimum-absolute-difference
 palo-alto-networks|minimum-number-of-food-buckets-to-feed-the-hamsters
 palo-alto-networks|multiply-strings
 palo-alto-networks|open-the-lock
@@ -15454,8 +15760,10 @@ paypal|zigzag-conversion
 paypay|best-time-to-buy-and-sell-stock
 paypay|block-placement-queries
 paypay|decode-string
+paypay|find-the-length-of-the-longest-common-prefix
 paypay|largest-3-same-digit-number-in-string
 paypay|min-cost-to-connect-all-points
+paypay|next-greater-element-ii
 paypay|peak-index-in-a-mountain-array
 paypay|search-in-rotated-sorted-array
 paypay|successful-pairs-of-spells-and-potions
@@ -15603,6 +15911,7 @@ phonepe|maximum-profit-in-job-scheduling
 phonepe|maximum-subarray
 phonepe|maximum-tastiness-of-candy-basket
 phonepe|maximum-total-damage-with-spell-casting
+phonepe|maximum-width-ramp
 phonepe|merge-intervals
 phonepe|minimum-cost-to-cut-a-stick
 phonepe|minimum-cost-to-reach-destination-in-time
@@ -15688,6 +15997,7 @@ pinterest|merge-intervals
 pinterest|merge-k-sorted-lists
 pinterest|minimize-result-by-adding-parentheses-to-expression
 pinterest|multiply-strings
+pinterest|number-of-connected-components-in-an-undirected-graph
 pinterest|number-of-islands
 pinterest|number-of-provinces
 pinterest|number-of-subarrays-that-match-a-pattern-i
@@ -15768,6 +16078,7 @@ pornhub|split-array-largest-sum
 pornhub|subsets
 pornhub|surrounded-regions
 pornhub|trapping-rain-water
+pornhub|valid-anagram
 pornhub|valid-parenthesis-string
 porter|longest-palindromic-substring
 porter|minimum-limit-of-balls-in-a-bag
@@ -15788,7 +16099,9 @@ publicis-sapient|largest-palindromic-number
 publicis-sapient|longest-common-prefix
 publicis-sapient|longest-repeating-character-replacement
 publicis-sapient|longest-substring-without-repeating-characters
+publicis-sapient|minimum-deletions-to-make-string-balanced
 publicis-sapient|minimum-sideway-jumps
+publicis-sapient|move-zeroes
 publicis-sapient|sum-of-subsequence-widths
 publicis-sapient|trapping-rain-water
 publicis-sapient|two-sum
@@ -15850,6 +16163,7 @@ qualcomm|merge-k-sorted-lists
 qualcomm|merge-sorted-array
 qualcomm|merge-two-sorted-lists
 qualcomm|middle-of-the-linked-list
+qualcomm|min-stack
 qualcomm|move-zeroes
 qualcomm|moving-average-from-data-stream
 qualcomm|next-greater-node-in-linked-list
@@ -15876,6 +16190,7 @@ qualcomm|string-compression-iii
 qualcomm|string-to-integer-atoi
 qualcomm|subarray-sum-equals-k
 qualcomm|swap-nodes-in-pairs
+qualcomm|time-based-key-value-store
 qualcomm|trapping-rain-water
 qualcomm|trapping-rain-water-ii
 qualcomm|two-sum
@@ -15942,6 +16257,7 @@ razorpay|smallest-good-base
 razorpay|two-best-non-overlapping-events
 razorpay|unique-paths
 rbc|best-time-to-buy-and-sell-stock
+rbc|merge-intervals
 rbc|spiral-matrix
 redbus|minimum-deletions-to-make-string-balanced
 redbus|second-highest-salary
@@ -15962,6 +16278,7 @@ remitly|merge-intervals
 remotestate|string-compression
 retailmenot|subsequence-of-size-k-with-the-largest-even-sum
 revolut|binary-tree-paths
+revolut|design-hashset
 revolut|encode-and-decode-tinyurl
 revolut|find-all-anagrams-in-a-string
 revolut|longest-common-prefix
@@ -16010,6 +16327,8 @@ rippling|merge-intervals
 rippling|merge-k-sorted-lists
 rippling|merge-two-sorted-lists
 rippling|minimum-number-of-taps-to-open-to-water-a-garden
+rippling|minimum-window-substring
+rippling|most-common-word
 rippling|number-of-islands
 rippling|number-of-visible-people-in-a-queue
 rippling|optimal-account-balancing
@@ -16136,6 +16455,7 @@ roku|vertical-order-traversal-of-a-binary-tree
 rubrik|3sum
 rubrik|4sum
 rubrik|alice-and-bob-playing-flower-game
+rubrik|building-h2o
 rubrik|candy-crush
 rubrik|cherry-pickup-ii
 rubrik|count-lattice-points-inside-a-circle
@@ -16236,14 +16556,18 @@ salesforce|find-the-minimum-area-to-cover-all-ones-ii
 salesforce|finding-the-number-of-visible-mountains
 salesforce|first-missing-positive
 salesforce|fruit-into-baskets
+salesforce|furthest-building-you-can-reach
 salesforce|game-of-life
 salesforce|gas-station
 salesforce|generate-parentheses
+salesforce|gray-code
 salesforce|group-anagrams
 salesforce|height-checker
 salesforce|house-robber-ii
 salesforce|house-robber-iii
+salesforce|integer-to-english-words
 salesforce|integer-to-roman
+salesforce|interleaving-string
 salesforce|jump-game-ii
 salesforce|k-closest-points-to-origin
 salesforce|k-diff-pairs-in-an-array
@@ -16256,6 +16580,7 @@ salesforce|last-stone-weight
 salesforce|least-number-of-unique-integers-after-k-removals
 salesforce|lexicographically-minimum-string-after-removing-stars
 salesforce|lfu-cache
+salesforce|logger-rate-limiter
 salesforce|longest-common-subsequence
 salesforce|longest-consecutive-sequence
 salesforce|longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
@@ -16285,6 +16610,7 @@ salesforce|maximum-palindromes-after-operations
 salesforce|maximum-path-quality-of-a-graph
 salesforce|maximum-product-of-three-numbers
 salesforce|maximum-product-subarray
+salesforce|maximum-profit-in-job-scheduling
 salesforce|maximum-subarray
 salesforce|maximum-team-size-with-overlapping-intervals
 salesforce|maximum-units-on-a-truck
@@ -16301,6 +16627,7 @@ salesforce|minimum-array-sum
 salesforce|minimum-difficulty-of-a-job-schedule
 salesforce|minimum-edge-reversals-so-every-node-is-reachable
 salesforce|minimum-equal-sum-of-two-arrays-after-replacing-zeros
+salesforce|minimum-knight-moves
 salesforce|minimum-number-of-taps-to-open-to-water-a-garden
 salesforce|minimum-operations-to-reduce-an-integer-to-0
 salesforce|minimum-removals-to-balance-array
@@ -16326,6 +16653,7 @@ salesforce|partition-equal-subset-sum
 salesforce|path-sum-ii
 salesforce|path-sum-iii
 salesforce|path-with-maximum-gold
+salesforce|path-with-maximum-probability
 salesforce|permutation-in-string
 salesforce|power-grid-maintenance
 salesforce|product-of-array-except-self
@@ -16377,6 +16705,7 @@ salesforce|valid-palindrome
 salesforce|valid-parentheses
 salesforce|valid-parenthesis-string
 salesforce|validate-binary-search-tree
+salesforce|validate-ip-address
 salesforce|verify-preorder-sequence-in-binary-search-tree
 salesforce|vertical-order-traversal-of-a-binary-tree
 salesforce|word-break
@@ -16405,6 +16734,7 @@ samsung|faulty-keyboard
 samsung|find-maximum-value-in-a-constrained-sequence
 samsung|find-median-from-data-stream
 samsung|find-peak-element
+samsung|find-the-maximum-length-of-valid-subsequence-iii
 samsung|find-the-width-of-columns-of-a-grid
 samsung|generate-parentheses
 samsung|guess-number-higher-or-lower
@@ -16502,6 +16832,7 @@ sap|two-sum
 sap|valid-palindrome
 sap|valid-parentheses
 sap|valid-perfect-square
+sap|validate-ip-address
 scale-ai|gas-station
 scaler|merge-intervals
 scaler|palindrome-partitioning
@@ -16524,6 +16855,7 @@ servicenow|combination-sum
 servicenow|container-with-most-water
 servicenow|critical-connections-in-a-network
 servicenow|daily-temperatures
+servicenow|find-k-th-smallest-pair-distance
 servicenow|find-minimum-diameter-after-merging-two-trees
 servicenow|find-peak-element
 servicenow|first-missing-positive
@@ -16575,6 +16907,7 @@ servicenow|simplify-path
 servicenow|single-element-in-a-sorted-array
 servicenow|sliding-window-maximum
 servicenow|sort-colors
+servicenow|spiral-matrix
 servicenow|string-compression
 servicenow|subarray-sum-equals-k
 servicenow|subarrays-with-k-different-integers
@@ -16629,6 +16962,7 @@ siemens|number-of-islands
 siemens|palindrome-number
 siemens|peaks-in-array
 siemens|remove-duplicates-from-sorted-array
+siemens|remove-nth-node-from-end-of-list
 siemens|reverse-string
 siemens|rotate-array
 siemens|single-number-iii
@@ -16656,6 +16990,7 @@ sigmoid|product-of-array-except-self
 sigmoid|reverse-nodes-in-k-group
 sigmoid|rotting-oranges
 sigmoid|trapping-rain-water
+sigmoid|two-sum
 sigmoid|valid-parentheses
 sig|block-placement-queries
 sig|design-memory-allocator
@@ -16708,6 +17043,8 @@ snapchat|design-add-and-search-words-data-structure
 snapchat|design-browser-history
 snapchat|design-hit-counter
 snapchat|design-log-storage-system
+snapchat|design-search-autocomplete-system
+snapchat|design-tic-tac-toe
 snapchat|edit-distance
 snapchat|escape-the-spreading-fire
 snapchat|evaluate-division
@@ -16717,6 +17054,7 @@ snapchat|frog-jump
 snapchat|game-of-life
 snapchat|group-anagrams
 snapchat|insert-delete-getrandom-o1
+snapchat|is-graph-bipartite
 snapchat|k-closest-points-to-origin
 snapchat|koko-eating-bananas
 snapchat|largest-merge-of-two-strings
@@ -16911,6 +17249,7 @@ snowflake|integer-to-english-words
 snowflake|jump-game-ii
 snowflake|keys-and-rooms
 snowflake|leaf-similar-trees
+snowflake|logger-rate-limiter
 snowflake|longest-univalue-path
 snowflake|lru-cache
 snowflake|making-a-large-island
@@ -17028,6 +17367,7 @@ splunk|meeting-rooms-ii
 splunk|minimum-height-trees
 splunk|number-of-distinct-islands
 splunk|number-of-islands
+splunk|odd-even-linked-list
 splunk|two-sum
 splunk|valid-parentheses
 spotify|analyze-user-website-visit-pattern
@@ -17096,6 +17436,7 @@ sprinklr|validate-stack-sequences
 squarepoint-capital|advantage-shuffle
 squarepoint-capital|basic-calculator
 squarepoint-capital|best-time-to-buy-and-sell-stock
+squarepoint-capital|boats-to-save-people
 squarepoint-capital|coin-change
 squarepoint-capital|count-ways-to-build-good-strings
 squarepoint-capital|couples-holding-hands
@@ -17113,6 +17454,7 @@ squarepoint-capital|merge-in-between-linked-lists
 squarepoint-capital|min-cost-climbing-stairs
 squarepoint-capital|minimize-malware-spread
 squarepoint-capital|minimum-equal-sum-of-two-arrays-after-replacing-zeros
+squarepoint-capital|minimum-moves-to-equal-array-elements
 squarepoint-capital|minimum-number-of-taps-to-open-to-water-a-garden
 squarepoint-capital|minimum-path-sum
 squarepoint-capital|minimum-sideway-jumps
@@ -17162,12 +17504,15 @@ stripe|minimum-penalty-for-a-shop
 stripe|next-permutation
 stripe|number-of-black-blocks
 stripe|one-edit-distance
+stripe|optimal-account-balancing
 stripe|parallel-courses-iii
+stripe|remove-interval
 stripe|simple-bank-system
 sumo-logic|decode-string
 sumo-logic|longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
 sumo-logic|minimize-hamming-distance-after-swap-operations
 sumo-logic|satisfiability-of-equality-equations
+swiggy|asteroid-collision
 swiggy|best-time-to-buy-and-sell-stock
 swiggy|count-days-without-meetings
 swiggy|count-good-meals
@@ -17245,8 +17590,10 @@ tcs|burst-balloons
 tcs|can-make-arithmetic-progression-from-sequence
 tcs|check-if-array-is-sorted-and-rotated
 tcs|check-if-array-pairs-are-divisible-by-k
+tcs|check-if-string-is-a-prefix-of-array
 tcs|climbing-stairs
 tcs|combine-two-tables
+tcs|concatenation-of-array
 tcs|consecutive-numbers
 tcs|container-with-most-water
 tcs|contains-duplicate
@@ -17259,12 +17606,14 @@ tcs|count-and-say
 tcs|count-number-of-pairs-with-absolute-difference-k
 tcs|count-odd-numbers-in-an-interval-range
 tcs|count-primes
+tcs|count-square-sum-triples
 tcs|count-the-digits-that-divide-a-number
 tcs|count-the-number-of-fair-pairs
 tcs|create-hello-world-function
 tcs|customer-who-visited-but-did-not-make-any-transactions
 tcs|daily-temperatures
 tcs|decode-string
+tcs|defuse-the-bomb
 tcs|delete-duplicate-emails
 tcs|delete-the-middle-node-of-a-linked-list
 tcs|department-highest-salary
@@ -17275,6 +17624,7 @@ tcs|distinct-subsequences
 tcs|distribute-coins-in-binary-tree
 tcs|divisor-game
 tcs|duplicate-emails
+tcs|edit-distance
 tcs|employee-bonus
 tcs|employees-earning-more-than-their-managers
 tcs|evaluate-reverse-polish-notation
@@ -17296,6 +17646,7 @@ tcs|find-peak-element
 tcs|find-pivot-index
 tcs|find-smallest-letter-greater-than-target
 tcs|find-subsequence-of-length-k-with-the-largest-sum
+tcs|find-the-difference
 tcs|find-the-duplicate-number
 tcs|find-the-highest-altitude
 tcs|find-the-index-of-the-first-occurrence-in-a-string
@@ -17312,6 +17663,7 @@ tcs|gas-station
 tcs|gcd-of-odd-and-even-sums
 tcs|generate-parentheses
 tcs|group-anagrams
+tcs|guess-number-higher-or-lower
 tcs|happy-number
 tcs|house-robber
 tcs|how-many-numbers-are-smaller-than-the-current-number
@@ -17322,6 +17674,7 @@ tcs|integer-to-roman
 tcs|intersection-of-two-arrays
 tcs|intersection-of-two-arrays-ii
 tcs|intersection-of-two-linked-lists
+tcs|invert-binary-tree
 tcs|isomorphic-strings
 tcs|jump-game
 tcs|jump-game-ii
@@ -17400,6 +17753,8 @@ tcs|non-overlapping-intervals
 tcs|nth-highest-salary
 tcs|number-of-good-pairs
 tcs|number-of-islands
+tcs|number-of-provinces
+tcs|number-of-ways-to-arrive-at-destination
 tcs|odd-even-linked-list
 tcs|online-stock-span
 tcs|palindrome-linked-list
@@ -17407,6 +17762,7 @@ tcs|palindrome-number
 tcs|palindrome-partitioning-iv
 tcs|partition-equal-subset-sum
 tcs|pascals-triangle
+tcs|pascals-triangle-ii
 tcs|peak-index-in-a-mountain-array
 tcs|permutation-in-string
 tcs|permutations
@@ -17420,6 +17776,7 @@ tcs|project-employees-i
 tcs|range-sum-query-immutable
 tcs|rank-transform-of-an-array
 tcs|ransom-note
+tcs|rearrange-array-elements-by-sign
 tcs|recyclable-and-low-fat-products
 tcs|reducing-dishes
 tcs|regular-expression-matching
@@ -17513,11 +17870,13 @@ tcs|word-ladder
 tcs|zigzag-conversion
 tcs|zigzag-grid-traversal-with-skip
 tech-mahindra|best-time-to-buy-and-sell-stock
+tech-mahindra|cherry-pickup
 tech-mahindra|maximum-subarray
 tech-mahindra|reverse-integer
 tech-mahindra|two-sum
 techolution|jump-game
 tekion|best-time-to-buy-and-sell-stock-iii
+tekion|bulb-switcher
 tekion|count-the-number-of-infection-sequences
 tekion|daily-temperatures
 tekion|find-first-and-last-position-of-element-in-sorted-array
@@ -17525,6 +17884,7 @@ tekion|find-k-th-smallest-pair-distance
 tekion|find-median-from-data-stream
 tekion|find-minimum-diameter-after-merging-two-trees
 tekion|gas-station
+tekion|interval-list-intersections
 tekion|largest-divisible-subset
 tekion|letter-combinations-of-a-phone-number
 tekion|lexicographically-maximum-mex-array
@@ -17554,14 +17914,17 @@ tencent|lru-cache
 tencent|minimum-factorization
 tencent|remove-boxes
 tencent|valid-parentheses
+teradata|coin-change
 teradata|count-pairs-in-two-arrays
 teradata|find-the-sum-of-the-power-of-all-subsequences
+teradata|longest-consecutive-sequence
 teradata|maximize-the-minimum-powered-city
 teradata|minimum-cost-to-hire-k-workers
 teradata|minimum-jumps-to-reach-end-via-prime-teleportation
 teradata|minimum-operations-to-make-binary-palindrome
 teradata|reducing-dishes
 teradata|remove-boxes
+teradata|task-scheduler
 tesco|insert-interval
 tesco|merge-intervals
 tesla|3sum
@@ -17612,6 +17975,7 @@ texas-instruments|generate-parentheses
 texas-instruments|kth-largest-element-in-an-array
 texas-instruments|minimum-path-sum
 texas-instruments|partition-array-into-two-arrays-to-minimize-sum-difference
+texas-instruments|rotate-function
 texas-instruments|substring-with-concatenation-of-all-words
 the-trade-desk|basic-calculator-ii
 the-trade-desk|find-the-length-of-the-longest-common-prefix
@@ -17813,6 +18177,7 @@ tiktok|make-costs-of-paths-equal-in-a-binary-tree
 tiktok|making-a-large-island
 tiktok|matchsticks-to-square
 tiktok|max-area-of-island
+tiktok|max-chunks-to-make-sorted
 tiktok|max-consecutive-ones-iii
 tiktok|max-stack
 tiktok|maximal-score-after-applying-k-operations
@@ -18003,9 +18368,11 @@ tiktok|valid-tic-tac-toe-state
 tiktok|valid-word-abbreviation
 tiktok|validate-ip-address
 tiktok|verify-preorder-sequence-in-binary-search-tree
+tiktok|vertical-order-traversal-of-a-binary-tree
 tiktok|walls-and-gates
 tiktok|water-and-jug-problem
 tiktok|wiggle-sort
+tiktok|wildcard-matching
 tiktok|word-break
 tiktok|word-break-ii
 tiktok|word-ladder
@@ -18039,6 +18406,7 @@ tinkoff|two-sum
 tinkoff|valid-palindrome
 toast|best-time-to-buy-and-sell-stock
 toast|best-time-to-buy-and-sell-stock-ii
+toast|best-time-to-buy-and-sell-stock-with-cooldown
 toast|find-the-celebrity
 toast|two-sum
 toast|valid-parentheses
@@ -18063,6 +18431,7 @@ trend-micro|avoid-flood-in-the-city
 trexquant|3sum
 trexquant|best-time-to-buy-and-sell-stock
 trexquant|brick-wall
+trexquant|container-with-most-water
 trexquant|koko-eating-bananas
 trexquant|letter-combinations-of-a-phone-number
 trexquant|max-difference-you-can-get-from-changing-an-integer
@@ -18235,6 +18604,7 @@ uber|array-with-elements-not-equal-to-average-of-neighbors
 uber|asteroid-collision
 uber|basic-calculator
 uber|basic-calculator-ii
+uber|best-position-for-a-service-centre
 uber|best-time-to-buy-and-sell-stock
 uber|best-time-to-buy-and-sell-stock-using-strategy
 uber|binary-searchable-numbers-in-an-unsorted-array
@@ -18400,6 +18770,7 @@ uber|make-lexicographically-smallest-array-by-swapping-elements
 uber|making-a-large-island
 uber|match-alphanumerical-pattern-in-matrix-i
 uber|matchsticks-to-square
+uber|max-points-on-a-line
 uber|maximize-amount-after-two-days-of-conversions
 uber|maximize-sum-of-array-after-k-negations
 uber|maximize-sum-of-weights-after-edge-removals
@@ -18612,6 +18983,7 @@ uipath|as-far-from-land-as-possible
 uipath|binary-tree-cameras
 uipath|boats-to-save-people
 uipath|burst-balloons
+uipath|bus-routes
 uipath|collect-coins-in-a-tree
 uipath|escape-a-large-maze
 uipath|integer-to-roman
@@ -18672,6 +19044,7 @@ verily|happy-number
 verily|jump-game
 verily|kth-largest-element-in-an-array
 verily|logger-rate-limiter
+verily|longest-increasing-path-in-a-matrix
 verily|longest-string-chain
 verily|lru-cache
 verily|minimum-area-rectangle
@@ -18760,6 +19133,7 @@ visa|count-good-numbers
 visa|count-mentions-per-user
 visa|count-nodes-with-the-highest-score
 visa|count-palindromic-subsequences
+visa|count-subarrays-with-fixed-bounds
 visa|count-the-number-of-good-subarrays
 visa|count-ways-to-build-good-strings
 visa|course-schedule
@@ -18830,10 +19204,14 @@ visa|minimize-maximum-of-array
 visa|minimum-absolute-difference-between-elements-with-constraint
 visa|minimum-cost-path-with-teleportations
 visa|minimum-cost-to-move-between-indices
+visa|minimum-deletions-to-make-array-beautiful
+visa|minimum-length-of-string-after-operations
 visa|minimum-number-of-swaps-to-make-the-string-balanced
+visa|minimum-operations-to-make-array-palindromic
 visa|minimum-operations-to-write-the-letter-y-on-a-grid
 visa|minimum-suffix-flips
 visa|minimum-time-difference
+visa|move-zeroes
 visa|next-greater-element-ii
 visa|next-permutation
 visa|non-overlapping-intervals
@@ -18931,6 +19309,7 @@ walmart-labs|binary-tree-right-side-view
 walmart-labs|binary-tree-zigzag-level-order-traversal
 walmart-labs|boats-to-save-people
 walmart-labs|bus-routes
+walmart-labs|can-place-flowers
 walmart-labs|candy
 walmart-labs|capacity-to-ship-packages-within-d-days
 walmart-labs|cheapest-flights-within-k-stops
@@ -18980,6 +19359,7 @@ walmart-labs|integer-to-roman
 walmart-labs|jump-game
 walmart-labs|kth-largest-element-in-an-array
 walmart-labs|largest-rectangle-in-histogram
+walmart-labs|least-number-of-unique-integers-after-k-removals
 walmart-labs|letter-combinations-of-a-phone-number
 walmart-labs|lfu-cache
 walmart-labs|linked-list-cycle
@@ -19099,6 +19479,7 @@ wayfair|minimum-moves-to-reach-target-score
 wayfair|number-of-divisible-substrings
 wayfair|reaching-points
 wayfair|sliding-window-maximum
+wayfair|string-compression
 wayfair|team-scores-in-football-tournament
 wayfair|time-needed-to-rearrange-a-binary-string
 wayfair|tournament-winners
@@ -19112,6 +19493,7 @@ waymo|divide-array-in-sets-of-k-consecutive-numbers
 waymo|find-peak-element
 waymo|largest-rectangle-in-histogram
 waymo|logger-rate-limiter
+waymo|lowest-common-ancestor-of-a-binary-tree
 waymo|majority-element-ii
 waymo|max-points-on-a-line
 waymo|maximum-earnings-from-taxi
@@ -19134,6 +19516,7 @@ waymo|text-justification
 wayve|intervals-between-identical-elements
 wealthfront|minimum-number-of-steps-to-make-two-strings-anagram-ii
 wells-fargo|backspace-string-compare
+wells-fargo|best-time-to-buy-and-sell-stock
 wells-fargo|count-binary-substrings
 wells-fargo|count-vowel-substrings-of-a-string
 wells-fargo|intersection-of-two-linked-lists
@@ -19179,6 +19562,8 @@ whatnot|maximal-square
 whatnot|meeting-rooms-ii
 whatnot|number-of-islands
 whatnot|remove-all-adjacent-duplicates-in-string
+whatnot|remove-all-adjacent-duplicates-in-string-ii
+whatnot|search-a-2d-matrix
 whatnot|search-a-2d-matrix-ii
 whatnot|squares-of-a-sorted-array
 whatnot|valid-palindrome-ii
@@ -19288,6 +19673,7 @@ wix|word-search-ii
 workday|break-a-palindrome
 workday|container-with-most-water
 workday|group-anagrams
+workday|longest-consecutive-sequence
 workday|permutations
 workday|sort-colors
 workday|top-k-frequent-elements
@@ -19377,6 +19763,7 @@ yahoo|restore-ip-addresses
 yahoo|reverse-linked-list
 yahoo|roman-to-integer
 yahoo|search-in-rotated-sorted-array
+yahoo|search-insert-position
 yahoo|serialize-and-deserialize-binary-tree
 yahoo|shortest-path-in-binary-matrix
 yahoo|spiral-matrix
@@ -19693,6 +20080,7 @@ zoho|fair-distribution-of-cookies
 zoho|fibonacci-number
 zoho|find-first-and-last-position-of-element-in-sorted-array
 zoho|find-lucky-integer-in-an-array
+zoho|find-mismatched-segments-between-two-strings
 zoho|find-missing-and-repeated-values
 zoho|find-peak-element
 zoho|find-the-duplicate-number
@@ -19744,6 +20132,7 @@ zoho|maximum-depth-of-binary-tree
 zoho|maximum-number-of-events-that-can-be-attended
 zoho|maximum-number-of-words-found-in-sentences
 zoho|maximum-subarray
+zoho|maximum-sum-circular-subarray
 zoho|median-of-two-sorted-arrays
 zoho|merge-close-characters
 zoho|merge-intervals
@@ -19789,12 +20178,14 @@ zoho|rotate-array
 zoho|rotate-image
 zoho|rotate-string
 zoho|rotting-oranges
+zoho|search-a-2d-matrix-ii
 zoho|search-in-rotated-sorted-array
 zoho|search-insert-position
 zoho|sequential-digits
 zoho|set-matrix-zeroes
 zoho|single-element-in-a-sorted-array
 zoho|sliding-window-maximum
+zoho|snakes-and-ladders
 zoho|sort-array-by-increasing-frequency
 zoho|sort-array-by-parity
 zoho|sort-characters-by-frequency
@@ -19839,7 +20230,10 @@ zomato|find-the-safest-path-in-a-grid
 zomato|first-missing-positive
 zomato|get-the-maximum-score
 zomato|isomorphic-strings
+zomato|jump-game-iv
+zomato|last-person-to-fit-in-the-bus
 zomato|lfu-cache
+zomato|longest-string-chain
 zomato|longest-substring-without-repeating-characters
 zomato|lru-cache
 zomato|maximal-square
@@ -19859,6 +20253,7 @@ zomato|shortest-cycle-in-a-graph
 zomato|single-element-in-a-sorted-array
 zomato|single-number-iii
 zomato|snakes-and-ladders
+zomato|split-array-largest-sum
 zomato|split-the-array-to-make-coprime-products
 zomato|the-skyline-problem
 zoom|lru-cache
@@ -19888,6 +20283,7 @@ zopsmart|reverse-words-in-a-string
 zopsmart|trapping-rain-water
 zopsmart|valid-anagram
 zopsmart|zigzag-conversion
+zs-associates|delete-duplicate-emails
 zs-associates|department-top-three-salaries
 zs-associates|largest-1-bordered-square
 zs-associates|longest-harmonious-subsequence
